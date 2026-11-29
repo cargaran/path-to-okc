@@ -353,7 +353,7 @@
       })};
     }).filter(function(c){ return c.teams.length > 0; });
     if (groups.length === 0) {
-      html += '<p class="sm muted" style="margin-top:16px">No tracked team matches that search. Path to OKC tracks the 2026 postseason picture — every team in the field, the first four out, and Auburn — 69 teams, not all of Division I.</p>';
+      html += '<p class="sm muted" style="margin-top:16px">No Division I team matches that search. Path to OKC covers all of Division I — try a school, nickname, or conference name.</p>';
     }
     html += groups.map(function(c){
       return '<section aria-label="' + esc(c.conference) + ' teams" style="margin-top:20px"><h3 class="conf-name">' + esc(c.conference) + '</h3><ul class="team-list">' +
@@ -402,7 +402,7 @@
     document.getElementById("metaLine").textContent = "Snapshot as of " + data.asOf + " · " + (ov.rankingsLabel || "");
     document.getElementById("footAsOf").textContent = "Data as of " + data.asOf;
     document.getElementById("championNote").textContent = ov.wcws.championNote || "";
-    document.getElementById("pickNote").textContent = "Every team in the 2026 field, plus the first four out and the highest-RPI team left home — " + ov.teamCount + " teams tracked (the postseason-relevant field, not all of Division I). The three dots are its conference, at-large, and Road to OKC paths. Star a team to follow it for 2027.";
+    document.getElementById("pickNote").textContent = "All of Division I — every team in the 2026 field, the first four out, and every other program: " + ov.teamCount + " teams, each with its three paths. The three dots are its conference, at-large, and Road to OKC paths. Star a team to follow it for 2027.";
     // WCWS recap
     document.getElementById("wcwsWrap").innerHTML =
       '<section aria-label="2026 Women\'s College World Series recap" class="card" style="margin-top:20px">' +
