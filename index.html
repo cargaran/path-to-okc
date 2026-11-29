@@ -62,6 +62,14 @@
   .team-main{flex:1;min-width:0;background:none;border:none;text-align:left;padding:10px 12px;color:var(--text);display:flex;align-items:center;gap:12px}
   .team-main .nm{display:block;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .team-main .sub{display:block;font-size:12px;color:var(--dim);margin-top:2px}
+  /* team-logos-v1: .teamlogo component (style guide §6.10) */
+  .teamlogo{position:relative;display:inline-flex;flex:none;width:24px;height:24px;border-radius:6px;background:#fff;border:1px solid var(--border);overflow:hidden;align-items:center;justify-content:center;vertical-align:-6px;margin-right:6px}
+  .teamlogo .tl-ini{font-size:9px;font-weight:800;letter-spacing:.02em;color:#5B6B82}
+  .teamlogo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:1px;background:#fff}
+  .teamlogo.sm{width:20px;height:20px;vertical-align:-5px;margin-right:5px}
+  .teamlogo.sm .tl-ini{font-size:8.5px}
+  .teamlogo.lg{width:34px;height:34px;vertical-align:0;margin-right:0}
+  .teamlogo.lg .tl-ini{font-size:11px}
   .dots{display:flex;align-items:center;gap:6px;flex:none}
   .star-btn{background:none;border:none;font-size:20px;line-height:1;padding:0 12px;color:var(--warn);flex:none}
   .star-btn.off{color:var(--dim)}
@@ -321,12 +329,32 @@
     ];
     return '<span class="dots" aria-hidden="true">' + dots.map(function(d){ return '<span class="dot dot-' + d.kind + '" title="' + esc(d.label) + '"></span>'; }).join("") + "</span>";
   }
+  /* team-logos-v1: hotlinked ESPN logo with initials-chip fallback (§6.10).
+     logoId is the canonical NCAA logo id (see data.js header); the snapshot
+     maps cover rows merged/cached before logoId existed. */
+  var LOGO_BASE = "https://a.espncdn.com/i/teamlogos/ncaa/500/";
+  function initialsOf(name){ var w = String(name || "").split(/\s+/).filter(Boolean); if (!w.length) return "?"; if (w.length === 1) return w[0].slice(0,2).toUpperCase(); return (w[0].charAt(0) + w[1].charAt(0)).toUpperCase(); }
+  var SNAP_LOGO = {}, TEAM_BY_NAME = {}, TEAM_BY_SHORT = {};
+  allTeams(SNAPSHOT).forEach(function(t){
+    if (t.logoId) SNAP_LOGO[String(t.id)] = t.logoId;
+    TEAM_BY_NAME[t.name] = t; TEAM_BY_SHORT[t.short] = t;
+  });
+  function logoIdOf(t){ return t.logoId || SNAP_LOGO[String(t.id)] || null; }
+  function teamLogoHTML(t, cls){
+    var id = logoIdOf(t);
+    var ini = (t.abbr && t.abbr.length <= 4) ? t.abbr : initialsOf(t.name);
+    var h = '<span class="teamlogo ' + (cls || "") + '" aria-hidden="true"><span class="tl-ini">' + esc(ini) + '</span>';
+    if (id) h += '<img src="' + LOGO_BASE + id + '.png" alt="" loading="lazy" onerror="this.remove()">';
+    return h + '</span>';
+  }
+  function logoForName(name, cls){ var t = TEAM_BY_NAME[name] || TEAM_BY_SHORT[name]; return t ? teamLogoHTML(t, cls || "sm") : ""; }
   function rowHtml(t, followRow){
     var star = followSet[t.id] ? "★" : "☆";
     var starCls = followSet[t.id] ? "star-btn" : "star-btn off";
     var starLabel = followSet[t.id] ? ("Unfollow " + t.name + " for 2027") : ("Follow " + t.name + " for 2027");
     return '<li class="team-row' + (selectedId === t.id ? " selected" : "") + '"' + (followRow ? ' data-follow-row' : ' data-team-row') + ' data-id="' + esc(t.id) + '">' +
       '<button type="button" class="team-main" data-team="' + esc(t.id) + '">' +
+        teamLogoHTML(t) +
         '<span style="min-width:0;flex:1"><span class="nm">' + esc(t.name) + '</span>' +
         '<span class="sub">' + esc(recordOf(t)) +
           (t.seed != null ? ' · <span class="seed-chip">No. ' + t.seed + ' seed</span>' : "") +
@@ -370,7 +398,7 @@
     var d = data.details ? data.details[selectedId] : null;
     if (!d) { wrap.innerHTML = ""; return; }
     var team = d.team, path = d.path;
-    var html = '<div style="margin-top:16px"><h2 class="font-display" style="font-size:38px;font-weight:700;text-transform:uppercase;line-height:1;margin:0">' + esc(team.name) + "</h2>" +
+    var html = '<div style="margin-top:16px"><div style="display:flex;gap:12px;align-items:center">' + teamLogoHTML(team, "lg") + '<h2 class="font-display" style="font-size:38px;font-weight:700;text-transform:uppercase;line-height:1;margin:0">' + esc(team.name) + "</h2></div>" +
       '<p class="sm muted" style="margin-top:4px">' + esc(team.conference) +
         (team.conference2027 ? " · moves to the " + esc(team.conference2027) + " in 2027" : "") + " · " + esc(recordOf(team)) +
         (team.finalRecord === 1 ? " (final)" : " (at selection)") +
@@ -415,11 +443,11 @@
     // Seeds
     document.getElementById("seedsWrap").innerHTML = refSection("Top 16 seeds — the regional hosts",
       '<div class="scrollx"><table class="seeds"><thead><tr><th>Seed</th><th>Team</th><th>Host site</th><th>At selection</th><th>Final</th><th>Finish</th></tr></thead><tbody>' +
-      ov.seeds.map(function(s){ return "<tr><td class='font-display' style='font-size:18px;font-weight:600'>" + s.seed + "</td><td style='font-weight:500'>" + esc(s.team) + "</td><td>" + esc(s.hostCity) + "</td><td>" + esc(s.selectionRecord) + "</td><td>" + esc(s.finalRecord) + "</td><td>" + esc(s.finish) + "</td></tr>"; }).join("") +
+      ov.seeds.map(function(s){ return "<tr><td class='font-display' style='font-size:18px;font-weight:600'>" + s.seed + "</td><td style='font-weight:500'>" + logoForName(s.team) + esc(s.team) + "</td><td>" + esc(s.hostCity) + "</td><td>" + esc(s.selectionRecord) + "</td><td>" + esc(s.finalRecord) + "</td><td>" + esc(s.finish) + "</td></tr>"; }).join("") +
       '</tbody></table></div><p class="small muted" style="margin-top:12px">New in 2026: the top 32 teams were seeded nationally in pods of four, and the top 16 hosted regionals. Nine of the 16 hosts were SEC teams.</p>', true);
     // Bubble
     function bubbleList(items){
-      return items.map(function(b){ return '<li style="list-style:none;margin-top:12px"><p class="sm" style="font-weight:600;margin:0">' + esc(b.team) + '</p><p class="sm muted" style="margin:2px 0 0">' + esc(b.note) + "</p></li>"; }).join("");
+      return items.map(function(b){ return '<li style="list-style:none;margin-top:12px"><p class="sm" style="font-weight:600;margin:0">' + logoForName(b.team) + esc(b.team) + '</p><p class="sm muted" style="margin:2px 0 0">' + esc(b.note) + "</p></li>"; }).join("");
     }
     document.getElementById("bubbleWrap").innerHTML = refSection("The bubble — last four in, first four out",
       '<div class="bubble-grid"><div><h3 class="font-display" style="font-size:18px;font-weight:600;text-transform:uppercase;color:var(--good);margin:0">Last four in</h3><ul style="margin:0;padding:0">' + bubbleList(ov.lastIn) + '</ul></div>' +
@@ -429,9 +457,9 @@
     var refHtml = "";
     refHtml += refSection("How the tournament works", '<ul class="disc">' + ref.formatPoints.map(function(p){ return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>");
     refHtml += refSection("Selection & the RPI bubble", '<ul class="disc">' + ref.selectionPoints.map(function(p){ return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>");
-    refHtml += refSection("Final RPI — top 40", '<ol class="rank-list">' + ref.rpi.map(function(r){ return '<li><span class="rk">' + r.rank + '</span><span style="flex:1;font-weight:500">' + esc(r.team) + '</span><span class="muted">' + esc(r.record) + "</span></li>"; }).join("") + '</ol><p class="small muted" style="margin-top:12px">' + esc(data.recordsNote || ov.recordsNote || "") + "</p>");
-    refHtml += refSection("Final coaches poll — top 25", '<ol class="rank-list">' + ref.poll.map(function(r){ return '<li><span class="rk">' + r.rank + '</span><span style="flex:1;font-weight:500">' + esc(r.team) + '</span><span class="muted">' + esc(r.record) + " · " + r.points + " pts</span></li>"; }).join("") + '</ol><p class="small muted" style="margin-top:12px">NFCA/GoRout coaches poll, June 9, 2026. Texas took 31 first-place votes. Also receiving votes: Belmont, Ole Miss, South Florida, Clemson, South Carolina, and Southeastern Louisiana.</p>');
-    refHtml += refSection("The 31 automatic qualifiers", '<ul class="aq-list">' + ref.aq.map(function(a){ return "<li><span style='font-weight:600'>" + esc(a.team) + '</span> <span class="muted">· ' + esc(a.conference) + "</span>" + (a.note ? '<span class="small muted" style="display:block">' + esc(a.note) + "</span>" : "") + "</li>"; }).join("") + "</ul>");
+    refHtml += refSection("Final RPI — top 40", '<ol class="rank-list">' + ref.rpi.map(function(r){ return '<li><span class="rk">' + r.rank + '</span><span style="flex:1;font-weight:500">' + logoForName(r.team) + esc(r.team) + '</span><span class="muted">' + esc(r.record) + "</span></li>"; }).join("") + '</ol><p class="small muted" style="margin-top:12px">' + esc(data.recordsNote || ov.recordsNote || "") + "</p>");
+    refHtml += refSection("Final coaches poll — top 25", '<ol class="rank-list">' + ref.poll.map(function(r){ return '<li><span class="rk">' + r.rank + '</span><span style="flex:1;font-weight:500">' + logoForName(r.team) + esc(r.team) + '</span><span class="muted">' + esc(r.record) + " · " + r.points + " pts</span></li>"; }).join("") + '</ol><p class="small muted" style="margin-top:12px">NFCA/GoRout coaches poll, June 9, 2026. Texas took 31 first-place votes. Also receiving votes: Belmont, Ole Miss, South Florida, Clemson, South Carolina, and Southeastern Louisiana.</p>');
+    refHtml += refSection("The 31 automatic qualifiers", '<ul class="aq-list">' + ref.aq.map(function(a){ return "<li>" + logoForName(a.team) + "<span style='font-weight:600'>" + esc(a.team) + '</span> <span class="muted">· ' + esc(a.conference) + "</span>" + (a.note ? '<span class="small muted" style="display:block">' + esc(a.note) + "</span>" : "") + "</li>"; }).join("") + "</ul>");
     refHtml += refSection("The other tournament — the NISC", '<p class="font-display" style="font-size:24px;font-weight:600;text-transform:uppercase;margin:0">' + esc(ref.nisc.headline) + '</p><ul class="disc" style="margin-top:12px">' + ref.nisc.points.map(function(p){ return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>");
     refHtml += refSection(ref.outlook2027.headline, '<div class="dates">' + ref.outlook2027.dates.map(function(d){ return '<div class="row"><dt style="font-weight:600">' + esc(d.label) + '</dt><dd class="muted" style="margin:0">' + esc(d.value) + "</dd></div>"; }).join("") + '</div><ul class="disc" style="margin-top:16px">' + ref.outlook2027.points.map(function(p){ return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>");
     refHtml += refSection("Sources", '<ul style="list-style:none;margin:0;padding:0">' + ref.sources.map(function(s){ return '<li style="margin-top:8px"><a href="' + esc(s.url) + '" target="_blank" rel="noreferrer" style="font-weight:500">' + esc(s.label) + "</a></li>"; }).join("") + "</ul>");

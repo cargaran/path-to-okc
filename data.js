@@ -1,3 +1,8 @@
+// Path to OKC — bundled data snapshot. Team rows carry id (ESPN
+// college-softball team id) plus logoId: the canonical NCAA logo id the
+// ESPN API team record points at (teamlogos/ncaa/500/<logoId>.png),
+// resolved from the ESPN API on Nov 29, 2026. Display-only; logos are
+// hotlinked at runtime, never bundled.
 window.CARGARAN_SNAPSHOT = {
  "asOf": "Sunday, November 29, 2026",
  "season": "2026",
@@ -10,6 +15,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "560",
+     "logoId": "333",
      "name": "Alabama Crimson Tide",
      "short": "Alabama",
      "abbr": "ALA",
@@ -29,6 +35,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "538",
+     "logoId": "251",
      "name": "Texas Longhorns",
      "short": "Texas",
      "abbr": "TEX",
@@ -48,6 +55,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "524",
+     "logoId": "201",
      "name": "Oklahoma Sooners",
      "short": "Oklahoma",
      "abbr": "OU",
@@ -67,6 +75,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "470",
+     "logoId": "8",
      "name": "Arkansas Razorbacks",
      "short": "Arkansas",
      "abbr": "ARK",
@@ -86,6 +95,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "487",
+     "logoId": "57",
      "name": "Florida Gators",
      "short": "Florida",
      "abbr": "FLA",
@@ -105,6 +115,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "611",
+     "logoId": "2633",
      "name": "Tennessee Lady Volunteers",
      "short": "Tennessee",
      "abbr": "TENN",
@@ -124,6 +135,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "490",
+     "logoId": "61",
      "name": "Georgia Bulldogs",
      "short": "Georgia",
      "abbr": "UGA",
@@ -143,6 +155,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "535",
+     "logoId": "245",
      "name": "Texas A&M Aggies",
      "short": "Texas A&M",
      "abbr": "TA&M",
@@ -162,6 +175,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "497",
+     "logoId": "99",
      "name": "LSU Tigers",
      "short": "LSU",
      "abbr": "LSU",
@@ -181,6 +195,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "562",
+     "logoId": "344",
      "name": "Mississippi State Bulldogs",
      "short": "Mississippi State",
      "abbr": "MSST",
@@ -200,6 +215,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "504",
+     "logoId": "145",
      "name": "Ole Miss Rebels",
      "short": "Ole Miss",
      "abbr": "MISS",
@@ -219,6 +235,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "605",
+     "logoId": "2579",
      "name": "South Carolina Gamecocks",
      "short": "South Carolina",
      "abbr": "SC",
@@ -238,6 +255,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "467",
+     "logoId": "2",
      "name": "Auburn Tigers",
      "short": "Auburn",
      "abbr": "AUB",
@@ -257,6 +275,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "503",
+     "logoId": "142",
      "name": "Missouri Tigers",
      "short": "Missouri",
      "abbr": "MIZ",
@@ -276,6 +295,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "494",
+     "logoId": "96",
      "name": "Kentucky Wildcats",
      "short": "Kentucky",
      "abbr": "UK",
@@ -300,6 +320,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "511",
+     "logoId": "158",
      "name": "Nebraska Cornhuskers",
      "short": "Nebraska",
      "abbr": "NEB",
@@ -319,6 +340,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "478",
+     "logoId": "26",
      "name": "UCLA Bruins",
      "short": "UCLA",
      "abbr": "UCLA",
@@ -338,6 +360,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "636",
+     "logoId": "2483",
      "name": "Oregon Ducks",
      "short": "Oregon",
      "abbr": "ORE",
@@ -357,6 +380,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "545",
+     "logoId": "264",
      "name": "Washington Huskies",
      "short": "Washington",
      "abbr": "WASH",
@@ -376,6 +400,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "818",
+     "logoId": "275",
      "name": "Wisconsin Badgers",
      "short": "Wisconsin",
      "abbr": "WIS",
@@ -395,6 +420,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "648",
+     "logoId": "84",
      "name": "Indiana Hoosiers",
      "short": "Indiana",
      "abbr": "IU",
@@ -414,6 +440,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "501",
+     "logoId": "130",
      "name": "Michigan Wolverines",
      "short": "Michigan",
      "abbr": "MICH",
@@ -433,6 +460,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "765",
+     "logoId": "77",
      "name": "Northwestern Wildcats",
      "short": "Northwestern",
      "abbr": "NU",
@@ -452,6 +480,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "601",
+     "logoId": "2509",
      "name": "Purdue Boilermakers",
      "short": "Purdue",
      "abbr": "PUR",
@@ -471,6 +500,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "579",
+     "logoId": "2294",
      "name": "Iowa Hawkeyes",
      "short": "Iowa",
      "abbr": "IOWA",
@@ -490,6 +520,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "768",
+     "logoId": "213",
      "name": "Penn State Nittany Lions",
      "short": "Penn State",
      "abbr": "PSU",
@@ -509,6 +540,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "520",
+     "logoId": "194",
      "name": "Ohio State Buckeyes",
      "short": "Ohio State",
      "abbr": "OSU",
@@ -528,6 +560,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "514",
+     "logoId": "164",
      "name": "Rutgers Scarlet Knights",
      "short": "Rutgers",
      "abbr": "RUTG",
@@ -547,6 +580,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "499",
+     "logoId": "120",
      "name": "Maryland Terrapins",
      "short": "Maryland",
      "abbr": "MD",
@@ -566,6 +600,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "502",
+     "logoId": "135",
      "name": "Minnesota Golden Gophers",
      "short": "Minnesota",
      "abbr": "MINN",
@@ -585,6 +620,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "500",
+     "logoId": "127",
      "name": "Michigan State Spartans",
      "short": "Michigan St",
      "abbr": "MSU",
@@ -604,6 +640,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "565",
+     "logoId": "356",
      "name": "Illinois Fighting Illini",
      "short": "Illinois",
      "abbr": "ILL",
@@ -628,6 +665,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "484",
+     "logoId": "52",
      "name": "Florida State Seminoles",
      "short": "Florida State",
      "abbr": "FSU",
@@ -647,6 +685,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "505",
+     "logoId": "150",
      "name": "Duke Blue Devils",
      "short": "Duke",
      "abbr": "DUKE",
@@ -666,6 +705,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "476",
+     "logoId": "24",
      "name": "Stanford Cardinal",
      "short": "Stanford",
      "abbr": "STAN",
@@ -685,6 +725,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "544",
+     "logoId": "259",
      "name": "Virginia Tech Hokies",
      "short": "Virginia Tech",
      "abbr": "VT",
@@ -704,6 +745,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "529",
+     "logoId": "228",
      "name": "Clemson Tigers",
      "short": "Clemson",
      "abbr": "CLEM",
@@ -723,6 +765,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "543",
+     "logoId": "258",
      "name": "Virginia Cavaliers",
      "short": "Virginia",
      "abbr": "UVA",
@@ -742,6 +785,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "495",
+     "logoId": "97",
      "name": "Louisville Cardinals",
      "short": "Louisville",
      "abbr": "LOU",
@@ -761,6 +805,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "489",
+     "logoId": "59",
      "name": "Georgia Tech Yellow Jackets",
      "short": "Georgia Tech",
      "abbr": "GT",
@@ -780,6 +825,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "508",
+     "logoId": "153",
      "name": "North Carolina Tar Heels",
      "short": "North Carolina",
      "abbr": "UNC",
@@ -799,6 +845,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "507",
+     "logoId": "152",
      "name": "NC State Wolfpack",
      "short": "NC State",
      "abbr": "NCSU",
@@ -818,6 +865,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "493",
+     "logoId": "87",
      "name": "Notre Dame Fighting Irish",
      "short": "Notre Dame",
      "abbr": "ND",
@@ -837,6 +885,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "527",
+     "logoId": "221",
      "name": "Pittsburgh Panthers",
      "short": "Pitt",
      "abbr": "PITT",
@@ -856,6 +905,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "793",
+     "logoId": "183",
      "name": "Syracuse Orange",
      "short": "Syracuse",
      "abbr": "SYR",
@@ -875,6 +925,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "477",
+     "logoId": "25",
      "name": "California Golden Bears",
      "short": "California",
      "abbr": "CAL",
@@ -894,6 +945,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "498",
+     "logoId": "103",
      "name": "Boston College Eagles",
      "short": "Boston College",
      "abbr": "BC",
@@ -918,6 +970,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "613",
+     "logoId": "2641",
      "name": "Texas Tech Red Raiders",
      "short": "Texas Tech",
      "abbr": "TTU",
@@ -937,6 +990,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "522",
+     "logoId": "197",
      "name": "Oklahoma State Cowgirls",
      "short": "Oklahoma State",
      "abbr": "OKST",
@@ -956,6 +1010,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "471",
+     "logoId": "9",
      "name": "Arizona State Sun Devils",
      "short": "Arizona State",
      "abbr": "ASU",
@@ -975,6 +1030,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "472",
+     "logoId": "12",
      "name": "Arizona Wildcats",
      "short": "Arizona",
      "abbr": "ARIZ",
@@ -994,6 +1050,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "572",
+     "logoId": "2116",
      "name": "UCF Knights",
      "short": "UCF",
      "abbr": "UCF",
@@ -1013,6 +1070,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "580",
+     "logoId": "2305",
      "name": "Kansas Jayhawks",
      "short": "Kansas",
      "abbr": "KU",
@@ -1032,6 +1090,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "533",
+     "logoId": "239",
      "name": "Baylor Bears",
      "short": "Baylor",
      "abbr": "BAY",
@@ -1051,6 +1110,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "727",
+     "logoId": "66",
      "name": "Iowa State Cyclones",
      "short": "Iowa State",
      "abbr": "ISU",
@@ -1070,6 +1130,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "540",
+     "logoId": "254",
      "name": "Utah Utes",
      "short": "Utah",
      "abbr": "UTAH",
@@ -1089,6 +1150,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "536",
+     "logoId": "248",
      "name": "Houston Cougars",
      "short": "Houston",
      "abbr": "HOU",
@@ -1108,6 +1170,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "539",
+     "logoId": "252",
      "name": "BYU Cougars",
      "short": "BYU",
      "abbr": "BYU",
@@ -1132,6 +1195,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "488",
+     "logoId": "58",
      "name": "South Florida Bulls",
      "short": "South Florida",
      "abbr": "USF",
@@ -1151,6 +1215,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "618",
+     "logoId": "2724",
      "name": "Wichita State Shockers",
      "short": "Wichita State",
      "abbr": "WICH",
@@ -1170,6 +1235,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "575",
+     "logoId": "2226",
      "name": "Florida Atlantic Owls",
      "short": "FAU",
      "abbr": "FAU",
@@ -1189,6 +1255,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "592",
+     "logoId": "2429",
      "name": "Charlotte 49ers",
      "short": "Charlotte",
      "abbr": "CLT",
@@ -1208,6 +1275,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "506",
+     "logoId": "151",
      "name": "East Carolina Pirates",
      "short": "East Carolina",
      "abbr": "ECU",
@@ -1227,6 +1295,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "758",
+     "logoId": "249",
      "name": "North Texas Mean Green",
      "short": "North Texas",
      "abbr": "UNT",
@@ -1246,6 +1315,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "800",
+     "logoId": "202",
      "name": "Tulsa Golden Hurricane",
      "short": "Tulsa",
      "abbr": "TLSA",
@@ -1265,6 +1335,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "801",
+     "logoId": "5",
      "name": "UAB Blazers",
      "short": "UAB",
      "abbr": "UAB",
@@ -1284,6 +1355,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "651",
+     "logoId": "2636",
      "name": "UTSA Roadrunners",
      "short": "UTSA",
      "abbr": "UTSA",
@@ -1303,6 +1375,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "531",
+     "logoId": "235",
      "name": "Memphis Tigers",
      "short": "Memphis",
      "abbr": "MEM",
@@ -1327,6 +1400,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "738",
+     "logoId": "276",
      "name": "Marshall Thundering Herd",
      "short": "Marshall",
      "abbr": "MRSH",
@@ -1346,6 +1420,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "559",
+     "logoId": "326",
      "name": "Texas State Bobcats",
      "short": "Texas State",
      "abbr": "TXST",
@@ -1365,6 +1440,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "469",
+     "logoId": "6",
      "name": "South Alabama Jaguars",
      "short": "South Alabama",
      "abbr": "USA",
@@ -1384,6 +1460,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "635",
+     "logoId": "2433",
      "name": "UL Monroe Warhawks",
      "short": "UL Monroe",
      "abbr": "ULM",
@@ -1403,6 +1480,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "556",
+     "logoId": "309",
      "name": "Louisiana Ragin' Cajuns",
      "short": "Louisiana",
      "abbr": "UL",
@@ -1422,6 +1500,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "604",
+     "logoId": "2572",
      "name": "Southern Miss Golden Eagles",
      "short": "Southern Miss",
      "abbr": "USM",
@@ -1441,6 +1520,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "541",
+     "logoId": "256",
      "name": "James Madison Dukes",
      "short": "James Madison",
      "abbr": "JMU",
@@ -1460,6 +1540,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "632",
+     "logoId": "2653",
      "name": "Troy Trojans",
      "short": "Troy",
      "abbr": "TROY",
@@ -1479,6 +1560,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "634",
+     "logoId": "2026",
      "name": "App State Mountaineers",
      "short": "App State",
      "abbr": "APP",
@@ -1498,6 +1580,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "558",
+     "logoId": "324",
      "name": "Coastal Carolina Chanticleers",
      "short": "Coastal",
      "abbr": "CCU",
@@ -1517,6 +1600,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "550",
+     "logoId": "290",
      "name": "Georgia Southern Eagles",
      "short": "GA Southern",
      "abbr": "GASO",
@@ -1536,6 +1620,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "712",
+     "logoId": "2247",
      "name": "Georgia State Panthers",
      "short": "Georgia St",
      "abbr": "GAST",
@@ -1560,6 +1645,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "714",
+     "logoId": "2253",
      "name": "Grand Canyon Lopes",
      "short": "Grand Canyon",
      "abbr": "GCU",
@@ -1579,6 +1665,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "595",
+     "logoId": "2440",
      "name": "Nevada Wolf Pack",
      "short": "Nevada",
      "abbr": "NEV",
@@ -1598,6 +1685,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "594",
+     "logoId": "2439",
      "name": "UNLV Rebels",
      "short": "UNLV",
      "abbr": "UNLV",
@@ -1617,6 +1705,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "549",
+     "logoId": "278",
      "name": "Fresno State Bulldogs",
      "short": "Fresno St",
      "abbr": "FRES",
@@ -1636,6 +1725,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "676",
+     "logoId": "68",
      "name": "Boise State Broncos",
      "short": "Boise St",
      "abbr": "BOIS",
@@ -1655,6 +1745,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "474",
+     "logoId": "21",
      "name": "San Diego State Aztecs",
      "short": "San Diego St",
      "abbr": "SDSU",
@@ -1674,6 +1765,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "516",
+     "logoId": "167",
      "name": "New Mexico Lobos",
      "short": "New Mexico",
      "abbr": "UNM",
@@ -1693,6 +1785,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "689",
+     "logoId": "36",
      "name": "Colorado State Rams",
      "short": "Colorado St",
      "abbr": "CSU",
@@ -1712,6 +1805,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "475",
+     "logoId": "23",
      "name": "San José State Spartans",
      "short": "San José St",
      "abbr": "SJSU",
@@ -1731,6 +1825,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "808",
+     "logoId": "328",
      "name": "Utah State Aggies",
      "short": "Utah State",
      "abbr": "USU",
@@ -1755,6 +1850,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "646",
+     "logoId": "2066",
      "name": "Binghamton Bearcats",
      "short": "Binghamton",
      "abbr": "BING",
@@ -1774,6 +1870,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "653",
+     "logoId": "2803",
      "name": "Bryant Bulldogs",
      "short": "Bryant",
      "abbr": "BRY",
@@ -1793,6 +1890,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "566",
+     "logoId": "399",
      "name": "UAlbany Great Danes",
      "short": "UAlbany",
      "abbr": "ALB",
@@ -1812,6 +1910,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "804",
+     "logoId": "2378",
      "name": "UMBC Retrievers",
      "short": "UMBC",
      "abbr": "UMBC",
@@ -1831,6 +1930,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "803",
+     "logoId": "2349",
      "name": "UMass Lowell River Hawks",
      "short": "UMass Lowell",
      "abbr": "UML",
@@ -1850,6 +1950,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "622",
+     "logoId": "311",
      "name": "Maine Black Bears",
      "short": "Maine",
      "abbr": "ME",
@@ -1874,6 +1975,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "486",
+     "logoId": "56",
      "name": "Stetson Hatters",
      "short": "Stetson",
      "abbr": "STET",
@@ -1893,6 +1995,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "660",
+     "logoId": "2110",
      "name": "Central Arkansas Bears",
      "short": "C Arkansas",
      "abbr": "CARK",
@@ -1912,6 +2015,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1106",
+     "logoId": "2453",
      "name": "North Alabama Lions",
      "short": "North Alabama",
      "abbr": "UNA",
@@ -1931,6 +2035,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "650",
+     "logoId": "2454",
      "name": "North Florida Ospreys",
      "short": "North Florida",
      "abbr": "UNF",
@@ -1950,6 +2055,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "551",
+     "logoId": "294",
      "name": "Jacksonville Dolphins",
      "short": "Jacksonville",
      "abbr": "JAX",
@@ -1969,6 +2075,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "645",
+     "logoId": "526",
      "name": "Florida Gulf Coast Eagles",
      "short": "FGCU",
      "abbr": "FGCU",
@@ -1988,6 +2095,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "702",
+     "logoId": "2198",
      "name": "Eastern Kentucky Colonels",
      "short": "E Kentucky",
      "abbr": "EKU",
@@ -2007,6 +2115,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "129696",
+     "logoId": "2698",
      "name": "West Georgia Wolves",
      "short": "West Georgia",
      "abbr": "WES",
@@ -2026,6 +2135,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "732",
+     "logoId": "288",
      "name": "Lipscomb Bisons",
      "short": "Lipscomb",
      "abbr": "LIP",
@@ -2045,6 +2155,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1254",
+     "logoId": "2511",
      "name": "Queens University Royals",
      "short": "Queens",
      "abbr": "QUOC",
@@ -2064,6 +2175,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1150",
+     "logoId": "91",
      "name": "Bellarmine Knights",
      "short": "Bellarmine",
      "abbr": "BELL",
@@ -2088,6 +2200,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "708",
+     "logoId": "2230",
      "name": "Fordham Rams",
      "short": "Fordham",
      "abbr": "FOR",
@@ -2107,6 +2220,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "735",
+     "logoId": "2350",
      "name": "Loyola Chicago Ramblers",
      "short": "Loyola Chicago",
      "abbr": "LUC",
@@ -2126,6 +2240,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "779",
+     "logoId": "2603",
      "name": "Saint Joseph's Hawks",
      "short": "Saint Joseph's",
      "abbr": "JOES",
@@ -2145,6 +2260,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "692",
+     "logoId": "2168",
      "name": "Dayton Flyers",
      "short": "Dayton",
      "abbr": "DAY",
@@ -2164,6 +2280,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "654",
+     "logoId": "139",
      "name": "Saint Louis Billikens",
      "short": "Saint Louis",
      "abbr": "SLU",
@@ -2183,6 +2300,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "483",
+     "logoId": "45",
      "name": "George Washington Revolutionaries",
      "short": "G Washington",
      "abbr": "GW",
@@ -2202,6 +2320,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "578",
+     "logoId": "2244",
      "name": "George Mason Patriots",
      "short": "George Mason",
      "abbr": "GMU",
@@ -2221,6 +2340,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "776",
+     "logoId": "227",
      "name": "Rhode Island Rams",
      "short": "Rhode Island",
      "abbr": "URI",
@@ -2240,6 +2360,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "517",
+     "logoId": "179",
      "name": "St. Bonaventure Bonnies",
      "short": "St Bonaventure",
      "abbr": "SBU",
@@ -2264,6 +2385,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "481",
+     "logoId": "41",
      "name": "UConn Huskies",
      "short": "UConn",
      "abbr": "CONN",
@@ -2283,6 +2405,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "773",
+     "logoId": "2507",
      "name": "Providence Friars",
      "short": "Providence",
      "abbr": "PROV",
@@ -2302,6 +2425,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "510",
+     "logoId": "156",
      "name": "Creighton Bluejays",
      "short": "Creighton",
      "abbr": "CREI",
@@ -2321,6 +2445,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "607",
+     "logoId": "2599",
      "name": "St. John's Red Storm",
      "short": "St John's",
      "abbr": "SJU",
@@ -2340,6 +2465,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "680",
+     "logoId": "2086",
      "name": "Butler Bulldogs",
      "short": "Butler",
      "abbr": "BUT",
@@ -2359,6 +2485,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "696",
+     "logoId": "305",
      "name": "DePaul Blue Demons",
      "short": "DePaul",
      "abbr": "DEP",
@@ -2378,6 +2505,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "631",
+     "logoId": "2550",
      "name": "Seton Hall Pirates",
      "short": "Seton Hall",
      "abbr": "HALL",
@@ -2397,6 +2525,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "812",
+     "logoId": "222",
      "name": "Villanova Wildcats",
      "short": "Villanova",
      "abbr": "VILL",
@@ -2416,6 +2545,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "711",
+     "logoId": "46",
      "name": "Georgetown Hoyas",
      "short": "Georgetown",
      "abbr": "GTWN",
@@ -2440,6 +2570,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "724",
+     "logoId": "304",
      "name": "Idaho State Bengals",
      "short": "Idaho State",
      "abbr": "IDST",
@@ -2459,6 +2590,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "668",
+     "logoId": "16",
      "name": "Sacramento State Hornets",
      "short": "Sacramento St",
      "abbr": "SAC",
@@ -2478,6 +2610,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "761",
+     "logoId": "2458",
      "name": "Northern Colorado Bears",
      "short": "N Colorado",
      "abbr": "UNCO",
@@ -2497,6 +2630,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "743",
+     "logoId": "149",
      "name": "Montana Grizzlies",
      "short": "Montana",
      "abbr": "MONT",
@@ -2516,6 +2650,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "771",
+     "logoId": "2502",
      "name": "Portland State Vikings",
      "short": "Portland St",
      "abbr": "PRST",
@@ -2535,6 +2670,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "815",
+     "logoId": "2692",
      "name": "Weber State Wildcats",
      "short": "Weber St",
      "abbr": "WEB",
@@ -2559,6 +2695,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "807",
+     "logoId": "2908",
      "name": "South Carolina Upstate Spartans",
      "short": "SC Upstate",
      "abbr": "SCUP",
@@ -2578,6 +2715,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "775",
+     "logoId": "2515",
      "name": "Radford Highlanders",
      "short": "Radford",
      "abbr": "RAD",
@@ -2597,6 +2735,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "619",
+     "logoId": "2737",
      "name": "Winthrop Eagles",
      "short": "Winthrop",
      "abbr": "WIN",
@@ -2616,6 +2755,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "710",
+     "logoId": "2241",
      "name": "Gardner-Webb Runnin' Bulldogs",
      "short": "Gardner-Webb",
      "abbr": "GWEB",
@@ -2635,6 +2775,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "734",
+     "logoId": "2344",
      "name": "Longwood Lancers",
      "short": "Longwood",
      "abbr": "LONG",
@@ -2654,6 +2795,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "772",
+     "logoId": "2506",
      "name": "Presbyterian Blue Hose",
      "short": "Presbyterian",
      "abbr": "PRES",
@@ -2673,6 +2815,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "683",
+     "logoId": "2127",
      "name": "Charleston Southern Buccaneers",
      "short": "Charleston So",
      "abbr": "CHSO",
@@ -2697,6 +2840,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "577",
+     "logoId": "2239",
      "name": "Cal State Fullerton Titans",
      "short": "Cal State Fullerton",
      "abbr": "CSUF",
@@ -2716,6 +2860,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "553",
+     "logoId": "299",
      "name": "Long Beach State 49ers",
      "short": "Long Beach St",
      "abbr": "LBSU",
@@ -2735,6 +2880,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "644",
+     "logoId": "2540",
      "name": "UC Santa Barbara Gauchos",
      "short": "Santa Barbara",
      "abbr": "UCSB",
@@ -2754,6 +2900,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "491",
+     "logoId": "62",
      "name": "Hawai'i Rainbow Warriors",
      "short": "Hawai'i",
      "abbr": "HAW",
@@ -2773,6 +2920,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "802",
+     "logoId": "302",
      "name": "UC Davis Aggies",
      "short": "UC Davis",
      "abbr": "UCD",
@@ -2792,6 +2940,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1155",
+     "logoId": "28",
      "name": "UC San Diego Tritons",
      "short": "UC San Diego",
      "abbr": "UCSD",
@@ -2811,6 +2960,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "597",
+     "logoId": "2463",
      "name": "Cal State Northridge Matadors",
      "short": "CSU Northridge",
      "abbr": "CSUN",
@@ -2830,6 +2980,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "479",
+     "logoId": "27",
      "name": "UC Riverside Highlanders",
      "short": "UC Riverside",
      "abbr": "UCR",
@@ -2849,6 +3000,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "681",
+     "logoId": "2934",
      "name": "Cal State Bakersfield Roadrunners",
      "short": "Bakersfield",
      "abbr": "CSUB",
@@ -2868,6 +3020,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "473",
+     "logoId": "13",
      "name": "Cal Poly Mustangs",
      "short": "Cal Poly",
      "abbr": "CP",
@@ -2892,6 +3045,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "530",
+     "logoId": "232",
      "name": "Charleston Cougars",
      "short": "Charleston",
      "abbr": "COFC",
@@ -2911,6 +3065,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "564",
+     "logoId": "350",
      "name": "UNC Wilmington Seahawks",
      "short": "UNC Wilmington",
      "abbr": "UNCW",
@@ -2930,6 +3085,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "647",
+     "logoId": "2097",
      "name": "Campbell Fighting Camels",
      "short": "Campbell",
      "abbr": "CAM",
@@ -2949,6 +3105,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "719",
+     "logoId": "2275",
      "name": "Hofstra Pride",
      "short": "Hofstra",
      "abbr": "HOF",
@@ -2968,6 +3125,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "657",
+     "logoId": "2210",
      "name": "Elon Phoenix",
      "short": "Elon",
      "abbr": "ELON",
@@ -2987,6 +3145,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "699",
+     "logoId": "2182",
      "name": "Drexel Dragons",
      "short": "Drexel",
      "abbr": "DREX",
@@ -3006,6 +3165,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "659",
+     "logoId": "119",
      "name": "Towson Tigers",
      "short": "Towson",
      "abbr": "TOW",
@@ -3025,6 +3185,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "608",
+     "logoId": "2619",
      "name": "Stony Brook Seawolves",
      "short": "Stony Brook",
      "abbr": "STBK",
@@ -3044,6 +3205,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "590",
+     "logoId": "2405",
      "name": "Monmouth Hawks",
      "short": "Monmouth",
      "abbr": "MONM",
@@ -3063,6 +3225,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "716",
+     "logoId": "2261",
      "name": "Hampton Pirates",
      "short": "Hampton",
      "abbr": "HAMP",
@@ -3082,6 +3245,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "755",
+     "logoId": "2448",
      "name": "North Carolina A&T Aggies",
      "short": "NC A&T",
      "abbr": "NCAT",
@@ -3106,6 +3270,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "485",
+     "logoId": "55",
      "name": "Jacksonville State Gamecocks",
      "short": "Jacksonville State",
      "abbr": "JVST",
@@ -3125,6 +3290,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "576",
+     "logoId": "2229",
      "name": "Florida International Panthers",
      "short": "FIU",
      "abbr": "FIU",
@@ -3144,6 +3310,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "584",
+     "logoId": "2335",
      "name": "Liberty Flames",
      "short": "Liberty",
      "abbr": "LIB",
@@ -3163,6 +3330,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "496",
+     "logoId": "98",
      "name": "Western Kentucky Hilltoppers",
      "short": "Western KY",
      "abbr": "WKU",
@@ -3182,6 +3350,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "585",
+     "logoId": "2348",
      "name": "Louisiana Tech Bulldogs",
      "short": "Louisiana Tech",
      "abbr": "LT",
@@ -3201,6 +3370,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "602",
+     "logoId": "2534",
      "name": "Sam Houston Bearkats",
      "short": "Sam Houston",
      "abbr": "SHSU",
@@ -3220,6 +3390,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "515",
+     "logoId": "166",
      "name": "New Mexico State Aggies",
      "short": "New Mexico St",
      "abbr": "NMSU",
@@ -3239,6 +3410,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "693",
+     "logoId": "48",
      "name": "Delaware Blue Hens",
      "short": "Delaware",
      "abbr": "DEL",
@@ -3258,6 +3430,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "609",
+     "logoId": "2623",
      "name": "Missouri State Bears",
      "short": "Missouri St",
      "abbr": "MOST",
@@ -3277,6 +3450,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "589",
+     "logoId": "2393",
      "name": "Middle Tennessee Blue Raiders",
      "short": "MTSU",
      "abbr": "MTSU",
@@ -3296,6 +3470,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "810",
+     "logoId": "2638",
      "name": "UTEP Miners",
      "short": "UTEP",
      "abbr": "UTEP",
@@ -3315,6 +3490,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "661",
+     "logoId": "338",
      "name": "Kennesaw State Owls",
      "short": "Kennesaw St",
      "abbr": "KENN",
@@ -3339,6 +3515,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "764",
+     "logoId": "94",
      "name": "Northern Kentucky Norse",
      "short": "Northern Kentucky",
      "abbr": "NKU",
@@ -3358,6 +3535,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "778",
+     "logoId": "2523",
      "name": "Robert Morris Colonials",
      "short": "Robert Morris",
      "abbr": "RMU",
@@ -3377,6 +3555,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "621",
+     "logoId": "2754",
      "name": "Youngstown State Penguins",
      "short": "Youngstown St",
      "abbr": "YSU",
@@ -3396,6 +3575,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "697",
+     "logoId": "2174",
      "name": "Detroit Mercy Titans",
      "short": "Detroit Mercy",
      "abbr": "DETM",
@@ -3415,6 +3595,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "766",
+     "logoId": "2473",
      "name": "Oakland Golden Grizzlies",
      "short": "Oakland",
      "abbr": "OAK",
@@ -3434,6 +3615,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "715",
+     "logoId": "2739",
      "name": "Green Bay Phoenix",
      "short": "Green Bay",
      "abbr": "GB",
@@ -3453,6 +3635,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "729",
+     "logoId": "85",
      "name": "IU Indianapolis Jaguars",
      "short": "IU Indy",
      "abbr": "IUIN",
@@ -3477,6 +3660,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "513",
+     "logoId": "163",
      "name": "Princeton Tigers",
      "short": "Princeton",
      "abbr": "PRIN",
@@ -3496,6 +3680,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "528",
+     "logoId": "225",
      "name": "Brown Bears",
      "short": "Brown",
      "abbr": "BRWN",
@@ -3515,6 +3700,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "638",
+     "logoId": "171",
      "name": "Columbia Lions",
      "short": "Columbia",
      "abbr": "COLU",
@@ -3534,6 +3720,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "717",
+     "logoId": "108",
      "name": "Harvard Crimson",
      "short": "Harvard",
      "abbr": "HARV",
@@ -3553,6 +3740,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "512",
+     "logoId": "159",
      "name": "Dartmouth Big Green",
      "short": "Dartmouth",
      "abbr": "DART",
@@ -3572,6 +3760,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "690",
+     "logoId": "172",
      "name": "Cornell Big Red",
      "short": "Cornell",
      "abbr": "COR",
@@ -3591,6 +3780,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "820",
+     "logoId": "43",
      "name": "Yale Bulldogs",
      "short": "Yale",
      "abbr": "YALE",
@@ -3610,6 +3800,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "769",
+     "logoId": "219",
      "name": "Pennsylvania Quakers",
      "short": "Penn",
      "abbr": "PENN",
@@ -3634,6 +3825,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "587",
+     "logoId": "2368",
      "name": "Marist Red Foxes",
      "short": "Marist",
      "abbr": "MRST",
@@ -3653,6 +3845,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "777",
+     "logoId": "2520",
      "name": "Rider Broncs",
      "short": "Rider",
      "abbr": "RID",
@@ -3672,6 +3865,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "726",
+     "logoId": "314",
      "name": "Iona Gaels",
      "short": "Iona",
      "abbr": "IONA",
@@ -3691,6 +3885,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "705",
+     "logoId": "2217",
      "name": "Fairfield Stags",
      "short": "Fairfield",
      "abbr": "FAIR",
@@ -3710,6 +3905,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "774",
+     "logoId": "2514",
      "name": "Quinnipiac Bobcats",
      "short": "Quinnipiac",
      "abbr": "QUIN",
@@ -3729,6 +3925,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "665",
+     "logoId": "2561",
      "name": "Siena Saints",
      "short": "Siena",
      "abbr": "SIE",
@@ -3748,6 +3945,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "629",
+     "logoId": "2529",
      "name": "Sacred Heart Pioneers",
      "short": "Sacred Heart",
      "abbr": "SHU",
@@ -3767,6 +3965,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "652",
+     "logoId": "2099",
      "name": "Canisius Golden Griffins",
      "short": "Canisius",
      "abbr": "CAN",
@@ -3786,6 +3985,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "747",
+     "logoId": "116",
      "name": "Mount St. Mary's Mountaineers",
      "short": "Mount St Marys",
      "abbr": "MSM",
@@ -3805,6 +4005,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1141",
+     "logoId": "2771",
      "name": "Merrimack Warriors",
      "short": "Merrimack",
      "abbr": "MRMK",
@@ -3824,6 +4025,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "628",
+     "logoId": "2363",
      "name": "Manhattan Jaspers",
      "short": "Manhattan",
      "abbr": "MAN",
@@ -3843,6 +4045,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "752",
+     "logoId": "315",
      "name": "Niagara Purple Eagles",
      "short": "Niagara",
      "abbr": "NIA",
@@ -3862,6 +4065,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "791",
+     "logoId": "2612",
      "name": "Saint Peter's Peacocks",
      "short": "Saint Peter's",
      "abbr": "SPU",
@@ -3886,6 +4090,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "670",
+     "logoId": "2006",
      "name": "Akron Zips",
      "short": "Akron",
      "abbr": "AKR",
@@ -3905,6 +4110,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "519",
+     "logoId": "193",
      "name": "Miami (OH) RedHawks",
      "short": "Miami OH",
      "abbr": "M-OH",
@@ -3924,6 +4130,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "521",
+     "logoId": "195",
      "name": "Ohio Bobcats",
      "short": "Ohio",
      "abbr": "OHIO",
@@ -3943,6 +4150,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "682",
+     "logoId": "2117",
      "name": "Central Michigan Chippewas",
      "short": "C Michigan",
      "abbr": "CMU",
@@ -3962,6 +4170,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "817",
+     "logoId": "2711",
      "name": "Western Michigan Broncos",
      "short": "W Michigan",
      "abbr": "WMU",
@@ -3981,6 +4190,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "762",
+     "logoId": "2459",
      "name": "Northern Illinois Huskies",
      "short": "N Illinois",
      "abbr": "NIU",
@@ -4000,6 +4210,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "569",
+     "logoId": "2050",
      "name": "Ball State Cardinals",
      "short": "Ball State",
      "abbr": "BALL",
@@ -4019,6 +4230,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "581",
+     "logoId": "2309",
      "name": "Kent State Golden Flashes",
      "short": "Kent State",
      "abbr": "KENT",
@@ -4038,6 +4250,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "679",
+     "logoId": "2084",
      "name": "Buffalo Bulls",
      "short": "Buffalo",
      "abbr": "BUFF",
@@ -4057,6 +4270,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "799",
+     "logoId": "2649",
      "name": "Toledo Rockets",
      "short": "Toledo",
      "abbr": "TOL",
@@ -4076,6 +4290,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "740",
+     "logoId": "113",
      "name": "Massachusetts Minutemen",
      "short": "UMass",
      "abbr": "MASS",
@@ -4095,6 +4310,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "518",
+     "logoId": "189",
      "name": "Bowling Green Falcons",
      "short": "Bowling Green",
      "abbr": "BGSU",
@@ -4119,6 +4335,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "722",
+     "logoId": "47",
      "name": "Howard Bison",
      "short": "Howard",
      "abbr": "HOW",
@@ -4138,6 +4355,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "694",
+     "logoId": "2169",
      "name": "Delaware State Hornets",
      "short": "Delaware St",
      "abbr": "DSU",
@@ -4157,6 +4375,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "784",
+     "logoId": "2569",
      "name": "South Carolina State Bulldogs",
      "short": "SC State",
      "abbr": "SCST",
@@ -4176,6 +4395,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "746",
+     "logoId": "2415",
      "name": "Morgan State Bears",
      "short": "Morgan St",
      "abbr": "MORG",
@@ -4195,6 +4415,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "754",
+     "logoId": "2450",
      "name": "Norfolk State Spartans",
      "short": "Norfolk St",
      "abbr": "NORF",
@@ -4214,6 +4435,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "756",
+     "logoId": "2428",
      "name": "North Carolina Central Eagles",
      "short": "NC Central",
      "abbr": "NCCU",
@@ -4233,6 +4455,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "574",
+     "logoId": "2154",
      "name": "Coppin State Eagles",
      "short": "Coppin St",
      "abbr": "COPP",
@@ -4252,6 +4475,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "739",
+     "logoId": "2379",
      "name": "Maryland Eastern Shore Hawks",
      "short": "MD Eastern",
      "abbr": "UMES",
@@ -4276,6 +4500,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "625",
+     "logoId": "2057",
      "name": "Belmont Bruins",
      "short": "Belmont",
      "abbr": "BEL",
@@ -4295,6 +4520,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "786",
+     "logoId": "79",
      "name": "Southern Illinois Salukis",
      "short": "S Illinois",
      "abbr": "SIU",
@@ -4314,6 +4540,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "642",
+     "logoId": "2287",
      "name": "Illinois State Redbirds",
      "short": "Illinois St",
      "abbr": "ILST",
@@ -4333,6 +4560,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "763",
+     "logoId": "2460",
      "name": "Northern Iowa Panthers",
      "short": "Northern Iowa",
      "abbr": "UNI",
@@ -4352,6 +4580,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "748",
+     "logoId": "93",
      "name": "Murray State Racers",
      "short": "Murray St",
      "abbr": "MUR",
@@ -4371,6 +4600,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "492",
+     "logoId": "82",
      "name": "UIC Flames",
      "short": "UIC",
      "abbr": "UIC",
@@ -4390,6 +4620,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "561",
+     "logoId": "339",
      "name": "Evansville Purple Aces",
      "short": "Evansville",
      "abbr": "EVAN",
@@ -4409,6 +4640,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "662",
+     "logoId": "282",
      "name": "Indiana State Sycamores",
      "short": "Indiana St",
      "abbr": "INST",
@@ -4428,6 +4660,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "656",
+     "logoId": "2674",
      "name": "Valparaiso VALPARAISO",
      "short": "Valparaiso",
      "abbr": "VAL",
@@ -4447,6 +4680,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "678",
+     "logoId": "71",
      "name": "Bradley Braves",
      "short": "Bradley",
      "abbr": "BRAD",
@@ -4466,6 +4700,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "698",
+     "logoId": "2181",
      "name": "Drake Bulldogs",
      "short": "Drake",
      "abbr": "DRKE",
@@ -4490,6 +4725,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "814",
+     "logoId": "2681",
      "name": "Wagner Seahawks",
      "short": "Wagner",
      "abbr": "WAG",
@@ -4509,6 +4745,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "571",
+     "logoId": "2115",
      "name": "Central Connecticut Blue Devils",
      "short": "C Connecticut",
      "abbr": "CCSU",
@@ -4528,6 +4765,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "733",
+     "logoId": "112358",
      "name": "Long Island University Sharks",
      "short": "Long Island",
      "abbr": "LIU",
@@ -4547,6 +4785,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "706",
+     "logoId": "161",
      "name": "Fairleigh Dickinson Knights",
      "short": "FDU",
      "abbr": "FDU",
@@ -4566,6 +4805,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1241",
+     "logoId": "284",
      "name": "Stonehill Skyhawks",
      "short": "Stonehill",
      "abbr": "STO",
@@ -4585,6 +4825,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "583",
+     "logoId": "2330",
      "name": "Le Moyne Dolphins",
      "short": "Le Moyne",
      "abbr": "LEM",
@@ -4604,6 +4845,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "129708",
+     "logoId": "2441",
      "name": "New Haven Chargers",
      "short": "New Haven",
      "abbr": "NHVN",
@@ -4623,6 +4865,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "129697",
+     "logoId": "2385",
      "name": "Mercyhurst Lakers",
      "short": "Mercyhurst",
      "abbr": "MER",
@@ -4642,6 +4885,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "790",
+     "logoId": "2598",
      "name": "Saint Francis Red Flash",
      "short": "Saint Francis",
      "abbr": "SFPA",
@@ -4666,6 +4910,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "701",
+     "logoId": "2197",
      "name": "Eastern Illinois Panthers",
      "short": "Eastern Illinois",
      "abbr": "EIU",
@@ -4685,6 +4930,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "796",
+     "logoId": "2630",
      "name": "UT Martin Skyhawks",
      "short": "UT Martin",
      "abbr": "UTM",
@@ -4704,6 +4950,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1240",
+     "logoId": "2815",
      "name": "Lindenwood Lions",
      "short": "Lindenwood",
      "abbr": "LIN",
@@ -4723,6 +4970,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "783",
+     "logoId": "2565",
      "name": "SIU Edwardsville Cougars",
      "short": "SIUE",
      "abbr": "SIUE",
@@ -4742,6 +4990,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "603",
+     "logoId": "2546",
      "name": "Southeast Missouri State Redhawks",
      "short": "SE Missouri",
      "abbr": "SEMO",
@@ -4761,6 +5010,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "795",
+     "logoId": "2635",
      "name": "Tennessee Tech Golden Eagles",
      "short": "Tennessee Tech",
      "abbr": "TNTC",
@@ -4780,6 +5030,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1251",
+     "logoId": "88",
      "name": "Southern Indiana Screaming Eagles",
      "short": "S Indiana",
      "abbr": "USI",
@@ -4799,6 +5050,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "745",
+     "logoId": "2413",
      "name": "Morehead State Eagles",
      "short": "Morehead St",
      "abbr": "MORE",
@@ -4818,6 +5070,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "816",
+     "logoId": "2710",
      "name": "Western Illinois Leathernecks",
      "short": "W Illinois",
      "abbr": "WIU",
@@ -4837,6 +5090,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "794",
+     "logoId": "2634",
      "name": "Tennessee State Tigers",
      "short": "Tennessee St",
      "abbr": "TNST",
@@ -4861,6 +5115,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "677",
+     "logoId": "104",
      "name": "Boston University Terriers",
      "short": "Boston University",
      "abbr": "BU",
@@ -4880,6 +5135,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "563",
+     "logoId": "349",
      "name": "Army Black Knights",
      "short": "Army",
      "abbr": "ARMY",
@@ -4899,6 +5155,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "687",
+     "logoId": "2142",
      "name": "Colgate Raiders",
      "short": "Colgate",
      "abbr": "COLG",
@@ -4918,6 +5175,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "731",
+     "logoId": "2329",
      "name": "Lehigh Mountain Hawks",
      "short": "Lehigh",
      "abbr": "LEH",
@@ -4937,6 +5195,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "557",
+     "logoId": "322",
      "name": "Lafayette Leopards",
      "short": "Lafayette",
      "abbr": "LAF",
@@ -4956,6 +5215,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "667",
+     "logoId": "2083",
      "name": "Bucknell Bison",
      "short": "Bucknell",
      "abbr": "BUCK",
@@ -4975,6 +5235,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "720",
+     "logoId": "107",
      "name": "Holy Cross Crusaders",
      "short": "Holy Cross",
      "abbr": "HC",
@@ -4999,6 +5260,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "593",
+     "logoId": "2430",
      "name": "UNC Greensboro Spartans",
      "short": "UNC Greensboro",
      "abbr": "UNCG",
@@ -5018,6 +5280,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "637",
+     "logoId": "2535",
      "name": "Samford Bulldogs",
      "short": "Samford",
      "abbr": "SAM",
@@ -5037,6 +5300,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "620",
+     "logoId": "2747",
      "name": "Wofford Terriers",
      "short": "Wofford Terriers",
      "abbr": "WOF",
@@ -5056,6 +5320,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "617",
+     "logoId": "2717",
      "name": "Western Carolina Catamounts",
      "short": "W Carolina",
      "abbr": "WCU",
@@ -5075,6 +5340,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "684",
+     "logoId": "236",
      "name": "Chattanooga Mocs",
      "short": "Chattanooga",
      "abbr": "UTC",
@@ -5094,6 +5360,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "649",
+     "logoId": "2382",
      "name": "Mercer Bears",
      "short": "Mercer",
      "abbr": "MER",
@@ -5113,6 +5380,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "658",
+     "logoId": "2193",
      "name": "East Tennessee State Buccaneers",
      "short": "ETSU",
      "abbr": "ETSU",
@@ -5132,6 +5400,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "709",
+     "logoId": "231",
      "name": "Furman Paladins",
      "short": "Furman",
      "abbr": "FUR",
@@ -5156,6 +5425,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "741",
+     "logoId": "2377",
      "name": "McNeese Cowgirls",
      "short": "McNeese",
      "abbr": "MCN",
@@ -5175,6 +5445,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "663",
+     "logoId": "2545",
      "name": "Southeastern Louisiana Lady Lions",
      "short": "Southeastern Louisiana",
      "abbr": "SELA",
@@ -5194,6 +5465,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "582",
+     "logoId": "2320",
      "name": "Lamar Cardinals",
      "short": "Lamar",
      "abbr": "LAM",
@@ -5213,6 +5485,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "725",
+     "logoId": "2916",
      "name": "Incarnate Word Cardinals",
      "short": "Incarnate Word",
      "abbr": "UIW",
@@ -5232,6 +5505,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "753",
+     "logoId": "2447",
      "name": "Nicholls Colonels",
      "short": "Nicholls",
      "abbr": "NICH",
@@ -5251,6 +5525,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "792",
+     "logoId": "2617",
      "name": "Stephen F. Austin Lumberjacks",
      "short": "SF Austin",
      "abbr": "SFA",
@@ -5270,6 +5545,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "598",
+     "logoId": "2466",
      "name": "Northwestern State Demons",
      "short": "N'Western St",
      "abbr": "NWST",
@@ -5289,6 +5565,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "797",
+     "logoId": "357",
      "name": "Texas A&M-Corpus Christi Islanders",
      "short": "Texas A&M-CC",
      "abbr": "AMCC",
@@ -5308,6 +5585,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "721",
+     "logoId": "2277",
      "name": "Houston Christian Huskies",
      "short": "Hou Christian",
      "abbr": "HCU",
@@ -5327,6 +5605,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1237",
+     "logoId": "2837",
      "name": "East Texas A&M Lions",
      "short": "East Texas A&M",
      "abbr": "TAMC",
@@ -5351,6 +5630,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "785",
+     "logoId": "233",
      "name": "South Dakota Coyotes",
      "short": "South Dakota",
      "abbr": "SDAK",
@@ -5370,6 +5650,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "750",
+     "logoId": "2437",
      "name": "Omaha Mavericks",
      "short": "Omaha",
      "abbr": "OMA",
@@ -5389,6 +5670,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1188",
+     "logoId": "2900",
      "name": "St. Thomas Tommies",
      "short": "St Thomas",
      "abbr": "STMN",
@@ -5408,6 +5690,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "664",
+     "logoId": "2449",
      "name": "North Dakota State Bison",
      "short": "N Dakota St",
      "abbr": "NDSU",
@@ -5427,6 +5710,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "655",
+     "logoId": "2571",
      "name": "South Dakota State Jackrabbits",
      "short": "S Dakota St",
      "abbr": "SDST",
@@ -5446,6 +5730,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "757",
+     "logoId": "155",
      "name": "North Dakota Fighting Hawks",
      "short": "North Dakota",
      "abbr": "UND",
@@ -5465,6 +5750,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "805",
+     "logoId": "140",
      "name": "Kansas City Kangaroos",
      "short": "Kansas City",
      "abbr": "KC",
@@ -5489,6 +5775,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "707",
+     "logoId": "50",
      "name": "Florida A&M Rattlers",
      "short": "Florida A&M",
      "abbr": "FAMU",
@@ -5508,6 +5795,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "606",
+     "logoId": "2582",
      "name": "Southern Jaguars",
      "short": "Southern",
      "abbr": "SOU",
@@ -5527,6 +5815,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "612",
+     "logoId": "2640",
      "name": "Texas Southern Tigers",
      "short": "Texas Southern",
      "abbr": "TXSO",
@@ -5546,6 +5835,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "600",
+     "logoId": "2504",
      "name": "Prairie View A&M Lady Panthers",
      "short": "Prairie View",
      "abbr": "PV",
@@ -5565,6 +5855,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "672",
+     "logoId": "2011",
      "name": "Alabama State Hornets",
      "short": "Alabama St",
      "abbr": "ALST",
@@ -5584,6 +5875,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "570",
+     "logoId": "2065",
      "name": "Bethune-Cookman Wildcats",
      "short": "Bethune",
      "abbr": "BCU",
@@ -5603,6 +5895,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "639",
+     "logoId": "2296",
      "name": "Jackson State Tigers",
      "short": "Jackson St",
      "abbr": "JKST",
@@ -5622,6 +5915,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "713",
+     "logoId": "2755",
      "name": "Grambling Tigers",
      "short": "Grambling",
      "abbr": "GRAM",
@@ -5641,6 +5935,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "675",
+     "logoId": "2029",
      "name": "Arkansas-Pine Bluff Golden Lions",
      "short": "AR-Pine Bluff",
      "abbr": "UAPB",
@@ -5660,6 +5955,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "623",
+     "logoId": "2016",
      "name": "Alcorn State Braves",
      "short": "Alcorn St",
      "abbr": "ALCN",
@@ -5679,6 +5975,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "671",
+     "logoId": "2010",
      "name": "Alabama A&M Bulldogs",
      "short": "Alabama A&M",
      "abbr": "AAMU",
@@ -5698,6 +5995,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "742",
+     "logoId": "2400",
      "name": "Mississippi Valley State Delta Devils",
      "short": "Miss Valley St",
      "abbr": "MVSU",
@@ -5722,6 +6020,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "568",
+     "logoId": "2046",
      "name": "Austin Peay Governors",
      "short": "Austin Peay",
      "abbr": "APSU",
@@ -5765,6 +6064,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "1149",
+     "logoId": "2627",
      "name": "Tarleton State Texans",
      "short": "Tarleton St",
      "abbr": "TAR",
@@ -5784,6 +6084,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "809",
+     "logoId": "3084",
      "name": "Utah Valley Wolverines",
      "short": "Utah Valley",
      "abbr": "UVU",
@@ -5803,6 +6104,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "537",
+     "logoId": "250",
      "name": "UT Arlington Mavericks",
      "short": "UT Arlington",
      "abbr": "UTA",
@@ -5822,6 +6124,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "788",
+     "logoId": "253",
      "name": "Southern Utah Thunderbirds",
      "short": "Southern Utah",
      "abbr": "SUU",
@@ -5841,6 +6144,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "881",
+     "logoId": "3101",
      "name": "Utah Tech Trailblazers",
      "short": "Utah Tech",
      "abbr": "UTU",
@@ -5860,6 +6164,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "669",
+     "logoId": "2000",
      "name": "Abilene Christian Wildcats",
      "short": "Abilene Chrstn",
      "abbr": "ACU",
@@ -5884,6 +6189,7 @@ window.CARGARAN_SNAPSHOT = {
    "teams": [
     {
      "id": "780",
+     "logoId": "2608",
      "name": "Saint Mary's Gaels",
      "short": "Saint Mary's",
      "abbr": "SMC",
@@ -5903,6 +6209,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "586",
+     "logoId": "2351",
      "name": "Loyola Marymount Lions",
      "short": "LMU",
      "abbr": "LMU",
@@ -5922,6 +6229,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "781",
+     "logoId": "2541",
      "name": "Santa Clara Broncos",
      "short": "Santa Clara",
      "abbr": "SCU",
@@ -5941,6 +6249,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "525",
+     "logoId": "204",
      "name": "Oregon State Beavers",
      "short": "Oregon St",
      "abbr": "ORST",
@@ -5960,6 +6269,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "555",
+     "logoId": "301",
      "name": "San Diego Toreros",
      "short": "San Diego",
      "abbr": "USD",
@@ -5979,6 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "782",
+     "logoId": "2547",
      "name": "Seattle U Redhawks",
      "short": "Seattle U",
      "abbr": "SEA",
@@ -5998,6 +6309,7 @@ window.CARGARAN_SNAPSHOT = {
     },
     {
      "id": "767",
+     "logoId": "279",
      "name": "Pacific Tigers",
      "short": "Pacific",
      "abbr": "PAC",
@@ -6812,6 +7124,7 @@ window.CARGARAN_SNAPSHOT = {
   "467": {
    "team": {
     "id": "467",
+    "logoId": "2",
     "name": "Auburn Tigers",
     "short": "Auburn",
     "abbr": "AUB",
@@ -6846,6 +7159,7 @@ window.CARGARAN_SNAPSHOT = {
   "469": {
    "team": {
     "id": "469",
+    "logoId": "6",
     "name": "South Alabama Jaguars",
     "short": "South Alabama",
     "abbr": "USA",
@@ -6880,6 +7194,7 @@ window.CARGARAN_SNAPSHOT = {
   "470": {
    "team": {
     "id": "470",
+    "logoId": "8",
     "name": "Arkansas Razorbacks",
     "short": "Arkansas",
     "abbr": "ARK",
@@ -6920,6 +7235,7 @@ window.CARGARAN_SNAPSHOT = {
   "471": {
    "team": {
     "id": "471",
+    "logoId": "9",
     "name": "Arizona State Sun Devils",
     "short": "Arizona State",
     "abbr": "ASU",
@@ -6954,6 +7270,7 @@ window.CARGARAN_SNAPSHOT = {
   "472": {
    "team": {
     "id": "472",
+    "logoId": "12",
     "name": "Arizona Wildcats",
     "short": "Arizona",
     "abbr": "ARIZ",
@@ -6988,6 +7305,7 @@ window.CARGARAN_SNAPSHOT = {
   "473": {
    "team": {
     "id": "473",
+    "logoId": "13",
     "name": "Cal Poly Mustangs",
     "short": "Cal Poly",
     "abbr": "CP",
@@ -7022,6 +7340,7 @@ window.CARGARAN_SNAPSHOT = {
   "474": {
    "team": {
     "id": "474",
+    "logoId": "21",
     "name": "San Diego State Aztecs",
     "short": "San Diego St",
     "abbr": "SDSU",
@@ -7056,6 +7375,7 @@ window.CARGARAN_SNAPSHOT = {
   "475": {
    "team": {
     "id": "475",
+    "logoId": "23",
     "name": "San José State Spartans",
     "short": "San José St",
     "abbr": "SJSU",
@@ -7090,6 +7410,7 @@ window.CARGARAN_SNAPSHOT = {
   "476": {
    "team": {
     "id": "476",
+    "logoId": "24",
     "name": "Stanford Cardinal",
     "short": "Stanford",
     "abbr": "STAN",
@@ -7124,6 +7445,7 @@ window.CARGARAN_SNAPSHOT = {
   "477": {
    "team": {
     "id": "477",
+    "logoId": "25",
     "name": "California Golden Bears",
     "short": "California",
     "abbr": "CAL",
@@ -7158,6 +7480,7 @@ window.CARGARAN_SNAPSHOT = {
   "478": {
    "team": {
     "id": "478",
+    "logoId": "26",
     "name": "UCLA Bruins",
     "short": "UCLA",
     "abbr": "UCLA",
@@ -7198,6 +7521,7 @@ window.CARGARAN_SNAPSHOT = {
   "479": {
    "team": {
     "id": "479",
+    "logoId": "27",
     "name": "UC Riverside Highlanders",
     "short": "UC Riverside",
     "abbr": "UCR",
@@ -7232,6 +7556,7 @@ window.CARGARAN_SNAPSHOT = {
   "481": {
    "team": {
     "id": "481",
+    "logoId": "41",
     "name": "UConn Huskies",
     "short": "UConn",
     "abbr": "CONN",
@@ -7266,6 +7591,7 @@ window.CARGARAN_SNAPSHOT = {
   "483": {
    "team": {
     "id": "483",
+    "logoId": "45",
     "name": "George Washington Revolutionaries",
     "short": "G Washington",
     "abbr": "GW",
@@ -7300,6 +7626,7 @@ window.CARGARAN_SNAPSHOT = {
   "484": {
    "team": {
     "id": "484",
+    "logoId": "52",
     "name": "Florida State Seminoles",
     "short": "Florida State",
     "abbr": "FSU",
@@ -7340,6 +7667,7 @@ window.CARGARAN_SNAPSHOT = {
   "485": {
    "team": {
     "id": "485",
+    "logoId": "55",
     "name": "Jacksonville State Gamecocks",
     "short": "Jacksonville State",
     "abbr": "JVST",
@@ -7374,6 +7702,7 @@ window.CARGARAN_SNAPSHOT = {
   "486": {
    "team": {
     "id": "486",
+    "logoId": "56",
     "name": "Stetson Hatters",
     "short": "Stetson",
     "abbr": "STET",
@@ -7408,6 +7737,7 @@ window.CARGARAN_SNAPSHOT = {
   "487": {
    "team": {
     "id": "487",
+    "logoId": "57",
     "name": "Florida Gators",
     "short": "Florida",
     "abbr": "FLA",
@@ -7448,6 +7778,7 @@ window.CARGARAN_SNAPSHOT = {
   "488": {
    "team": {
     "id": "488",
+    "logoId": "58",
     "name": "South Florida Bulls",
     "short": "South Florida",
     "abbr": "USF",
@@ -7482,6 +7813,7 @@ window.CARGARAN_SNAPSHOT = {
   "489": {
    "team": {
     "id": "489",
+    "logoId": "59",
     "name": "Georgia Tech Yellow Jackets",
     "short": "Georgia Tech",
     "abbr": "GT",
@@ -7516,6 +7848,7 @@ window.CARGARAN_SNAPSHOT = {
   "490": {
    "team": {
     "id": "490",
+    "logoId": "61",
     "name": "Georgia Bulldogs",
     "short": "Georgia",
     "abbr": "UGA",
@@ -7556,6 +7889,7 @@ window.CARGARAN_SNAPSHOT = {
   "491": {
    "team": {
     "id": "491",
+    "logoId": "62",
     "name": "Hawai'i Rainbow Warriors",
     "short": "Hawai'i",
     "abbr": "HAW",
@@ -7590,6 +7924,7 @@ window.CARGARAN_SNAPSHOT = {
   "492": {
    "team": {
     "id": "492",
+    "logoId": "82",
     "name": "UIC Flames",
     "short": "UIC",
     "abbr": "UIC",
@@ -7624,6 +7959,7 @@ window.CARGARAN_SNAPSHOT = {
   "493": {
    "team": {
     "id": "493",
+    "logoId": "87",
     "name": "Notre Dame Fighting Irish",
     "short": "Notre Dame",
     "abbr": "ND",
@@ -7658,6 +7994,7 @@ window.CARGARAN_SNAPSHOT = {
   "494": {
    "team": {
     "id": "494",
+    "logoId": "96",
     "name": "Kentucky Wildcats",
     "short": "Kentucky",
     "abbr": "UK",
@@ -7692,6 +8029,7 @@ window.CARGARAN_SNAPSHOT = {
   "495": {
    "team": {
     "id": "495",
+    "logoId": "97",
     "name": "Louisville Cardinals",
     "short": "Louisville",
     "abbr": "LOU",
@@ -7726,6 +8064,7 @@ window.CARGARAN_SNAPSHOT = {
   "496": {
    "team": {
     "id": "496",
+    "logoId": "98",
     "name": "Western Kentucky Hilltoppers",
     "short": "Western KY",
     "abbr": "WKU",
@@ -7760,6 +8099,7 @@ window.CARGARAN_SNAPSHOT = {
   "497": {
    "team": {
     "id": "497",
+    "logoId": "99",
     "name": "LSU Tigers",
     "short": "LSU",
     "abbr": "LSU",
@@ -7800,6 +8140,7 @@ window.CARGARAN_SNAPSHOT = {
   "498": {
    "team": {
     "id": "498",
+    "logoId": "103",
     "name": "Boston College Eagles",
     "short": "Boston College",
     "abbr": "BC",
@@ -7834,6 +8175,7 @@ window.CARGARAN_SNAPSHOT = {
   "499": {
    "team": {
     "id": "499",
+    "logoId": "120",
     "name": "Maryland Terrapins",
     "short": "Maryland",
     "abbr": "MD",
@@ -7868,6 +8210,7 @@ window.CARGARAN_SNAPSHOT = {
   "500": {
    "team": {
     "id": "500",
+    "logoId": "127",
     "name": "Michigan State Spartans",
     "short": "Michigan St",
     "abbr": "MSU",
@@ -7902,6 +8245,7 @@ window.CARGARAN_SNAPSHOT = {
   "501": {
    "team": {
     "id": "501",
+    "logoId": "130",
     "name": "Michigan Wolverines",
     "short": "Michigan",
     "abbr": "MICH",
@@ -7936,6 +8280,7 @@ window.CARGARAN_SNAPSHOT = {
   "502": {
    "team": {
     "id": "502",
+    "logoId": "135",
     "name": "Minnesota Golden Gophers",
     "short": "Minnesota",
     "abbr": "MINN",
@@ -7970,6 +8315,7 @@ window.CARGARAN_SNAPSHOT = {
   "503": {
    "team": {
     "id": "503",
+    "logoId": "142",
     "name": "Missouri Tigers",
     "short": "Missouri",
     "abbr": "MIZ",
@@ -8004,6 +8350,7 @@ window.CARGARAN_SNAPSHOT = {
   "504": {
    "team": {
     "id": "504",
+    "logoId": "145",
     "name": "Ole Miss Rebels",
     "short": "Ole Miss",
     "abbr": "MISS",
@@ -8038,6 +8385,7 @@ window.CARGARAN_SNAPSHOT = {
   "505": {
    "team": {
     "id": "505",
+    "logoId": "150",
     "name": "Duke Blue Devils",
     "short": "Duke",
     "abbr": "DUKE",
@@ -8078,6 +8426,7 @@ window.CARGARAN_SNAPSHOT = {
   "506": {
    "team": {
     "id": "506",
+    "logoId": "151",
     "name": "East Carolina Pirates",
     "short": "East Carolina",
     "abbr": "ECU",
@@ -8112,6 +8461,7 @@ window.CARGARAN_SNAPSHOT = {
   "507": {
    "team": {
     "id": "507",
+    "logoId": "152",
     "name": "NC State Wolfpack",
     "short": "NC State",
     "abbr": "NCSU",
@@ -8146,6 +8496,7 @@ window.CARGARAN_SNAPSHOT = {
   "508": {
    "team": {
     "id": "508",
+    "logoId": "153",
     "name": "North Carolina Tar Heels",
     "short": "North Carolina",
     "abbr": "UNC",
@@ -8180,6 +8531,7 @@ window.CARGARAN_SNAPSHOT = {
   "510": {
    "team": {
     "id": "510",
+    "logoId": "156",
     "name": "Creighton Bluejays",
     "short": "Creighton",
     "abbr": "CREI",
@@ -8214,6 +8566,7 @@ window.CARGARAN_SNAPSHOT = {
   "511": {
    "team": {
     "id": "511",
+    "logoId": "158",
     "name": "Nebraska Cornhuskers",
     "short": "Nebraska",
     "abbr": "NEB",
@@ -8254,6 +8607,7 @@ window.CARGARAN_SNAPSHOT = {
   "512": {
    "team": {
     "id": "512",
+    "logoId": "159",
     "name": "Dartmouth Big Green",
     "short": "Dartmouth",
     "abbr": "DART",
@@ -8288,6 +8642,7 @@ window.CARGARAN_SNAPSHOT = {
   "513": {
    "team": {
     "id": "513",
+    "logoId": "163",
     "name": "Princeton Tigers",
     "short": "Princeton",
     "abbr": "PRIN",
@@ -8322,6 +8677,7 @@ window.CARGARAN_SNAPSHOT = {
   "514": {
    "team": {
     "id": "514",
+    "logoId": "164",
     "name": "Rutgers Scarlet Knights",
     "short": "Rutgers",
     "abbr": "RUTG",
@@ -8356,6 +8712,7 @@ window.CARGARAN_SNAPSHOT = {
   "515": {
    "team": {
     "id": "515",
+    "logoId": "166",
     "name": "New Mexico State Aggies",
     "short": "New Mexico St",
     "abbr": "NMSU",
@@ -8390,6 +8747,7 @@ window.CARGARAN_SNAPSHOT = {
   "516": {
    "team": {
     "id": "516",
+    "logoId": "167",
     "name": "New Mexico Lobos",
     "short": "New Mexico",
     "abbr": "UNM",
@@ -8424,6 +8782,7 @@ window.CARGARAN_SNAPSHOT = {
   "517": {
    "team": {
     "id": "517",
+    "logoId": "179",
     "name": "St. Bonaventure Bonnies",
     "short": "St Bonaventure",
     "abbr": "SBU",
@@ -8458,6 +8817,7 @@ window.CARGARAN_SNAPSHOT = {
   "518": {
    "team": {
     "id": "518",
+    "logoId": "189",
     "name": "Bowling Green Falcons",
     "short": "Bowling Green",
     "abbr": "BGSU",
@@ -8492,6 +8852,7 @@ window.CARGARAN_SNAPSHOT = {
   "519": {
    "team": {
     "id": "519",
+    "logoId": "193",
     "name": "Miami (OH) RedHawks",
     "short": "Miami OH",
     "abbr": "M-OH",
@@ -8526,6 +8887,7 @@ window.CARGARAN_SNAPSHOT = {
   "520": {
    "team": {
     "id": "520",
+    "logoId": "194",
     "name": "Ohio State Buckeyes",
     "short": "Ohio State",
     "abbr": "OSU",
@@ -8560,6 +8922,7 @@ window.CARGARAN_SNAPSHOT = {
   "521": {
    "team": {
     "id": "521",
+    "logoId": "195",
     "name": "Ohio Bobcats",
     "short": "Ohio",
     "abbr": "OHIO",
@@ -8594,6 +8957,7 @@ window.CARGARAN_SNAPSHOT = {
   "522": {
    "team": {
     "id": "522",
+    "logoId": "197",
     "name": "Oklahoma State Cowgirls",
     "short": "Oklahoma State",
     "abbr": "OKST",
@@ -8634,6 +8998,7 @@ window.CARGARAN_SNAPSHOT = {
   "524": {
    "team": {
     "id": "524",
+    "logoId": "201",
     "name": "Oklahoma Sooners",
     "short": "Oklahoma",
     "abbr": "OU",
@@ -8674,6 +9039,7 @@ window.CARGARAN_SNAPSHOT = {
   "525": {
    "team": {
     "id": "525",
+    "logoId": "204",
     "name": "Oregon State Beavers",
     "short": "Oregon St",
     "abbr": "ORST",
@@ -8708,6 +9074,7 @@ window.CARGARAN_SNAPSHOT = {
   "527": {
    "team": {
     "id": "527",
+    "logoId": "221",
     "name": "Pittsburgh Panthers",
     "short": "Pitt",
     "abbr": "PITT",
@@ -8742,6 +9109,7 @@ window.CARGARAN_SNAPSHOT = {
   "528": {
    "team": {
     "id": "528",
+    "logoId": "225",
     "name": "Brown Bears",
     "short": "Brown",
     "abbr": "BRWN",
@@ -8776,6 +9144,7 @@ window.CARGARAN_SNAPSHOT = {
   "529": {
    "team": {
     "id": "529",
+    "logoId": "228",
     "name": "Clemson Tigers",
     "short": "Clemson",
     "abbr": "CLEM",
@@ -8810,6 +9179,7 @@ window.CARGARAN_SNAPSHOT = {
   "530": {
    "team": {
     "id": "530",
+    "logoId": "232",
     "name": "Charleston Cougars",
     "short": "Charleston",
     "abbr": "COFC",
@@ -8844,6 +9214,7 @@ window.CARGARAN_SNAPSHOT = {
   "531": {
    "team": {
     "id": "531",
+    "logoId": "235",
     "name": "Memphis Tigers",
     "short": "Memphis",
     "abbr": "MEM",
@@ -8878,6 +9249,7 @@ window.CARGARAN_SNAPSHOT = {
   "533": {
    "team": {
     "id": "533",
+    "logoId": "239",
     "name": "Baylor Bears",
     "short": "Baylor",
     "abbr": "BAY",
@@ -8912,6 +9284,7 @@ window.CARGARAN_SNAPSHOT = {
   "535": {
    "team": {
     "id": "535",
+    "logoId": "245",
     "name": "Texas A&M Aggies",
     "short": "Texas A&M",
     "abbr": "TA&M",
@@ -8952,6 +9325,7 @@ window.CARGARAN_SNAPSHOT = {
   "536": {
    "team": {
     "id": "536",
+    "logoId": "248",
     "name": "Houston Cougars",
     "short": "Houston",
     "abbr": "HOU",
@@ -8986,6 +9360,7 @@ window.CARGARAN_SNAPSHOT = {
   "537": {
    "team": {
     "id": "537",
+    "logoId": "250",
     "name": "UT Arlington Mavericks",
     "short": "UT Arlington",
     "abbr": "UTA",
@@ -9020,6 +9395,7 @@ window.CARGARAN_SNAPSHOT = {
   "538": {
    "team": {
     "id": "538",
+    "logoId": "251",
     "name": "Texas Longhorns",
     "short": "Texas",
     "abbr": "TEX",
@@ -9060,6 +9436,7 @@ window.CARGARAN_SNAPSHOT = {
   "539": {
    "team": {
     "id": "539",
+    "logoId": "252",
     "name": "BYU Cougars",
     "short": "BYU",
     "abbr": "BYU",
@@ -9094,6 +9471,7 @@ window.CARGARAN_SNAPSHOT = {
   "540": {
    "team": {
     "id": "540",
+    "logoId": "254",
     "name": "Utah Utes",
     "short": "Utah",
     "abbr": "UTAH",
@@ -9128,6 +9506,7 @@ window.CARGARAN_SNAPSHOT = {
   "541": {
    "team": {
     "id": "541",
+    "logoId": "256",
     "name": "James Madison Dukes",
     "short": "James Madison",
     "abbr": "JMU",
@@ -9162,6 +9541,7 @@ window.CARGARAN_SNAPSHOT = {
   "543": {
    "team": {
     "id": "543",
+    "logoId": "258",
     "name": "Virginia Cavaliers",
     "short": "Virginia",
     "abbr": "UVA",
@@ -9196,6 +9576,7 @@ window.CARGARAN_SNAPSHOT = {
   "544": {
    "team": {
     "id": "544",
+    "logoId": "259",
     "name": "Virginia Tech Hokies",
     "short": "Virginia Tech",
     "abbr": "VT",
@@ -9230,6 +9611,7 @@ window.CARGARAN_SNAPSHOT = {
   "545": {
    "team": {
     "id": "545",
+    "logoId": "264",
     "name": "Washington Huskies",
     "short": "Washington",
     "abbr": "WASH",
@@ -9264,6 +9646,7 @@ window.CARGARAN_SNAPSHOT = {
   "549": {
    "team": {
     "id": "549",
+    "logoId": "278",
     "name": "Fresno State Bulldogs",
     "short": "Fresno St",
     "abbr": "FRES",
@@ -9298,6 +9681,7 @@ window.CARGARAN_SNAPSHOT = {
   "550": {
    "team": {
     "id": "550",
+    "logoId": "290",
     "name": "Georgia Southern Eagles",
     "short": "GA Southern",
     "abbr": "GASO",
@@ -9332,6 +9716,7 @@ window.CARGARAN_SNAPSHOT = {
   "551": {
    "team": {
     "id": "551",
+    "logoId": "294",
     "name": "Jacksonville Dolphins",
     "short": "Jacksonville",
     "abbr": "JAX",
@@ -9366,6 +9751,7 @@ window.CARGARAN_SNAPSHOT = {
   "553": {
    "team": {
     "id": "553",
+    "logoId": "299",
     "name": "Long Beach State 49ers",
     "short": "Long Beach St",
     "abbr": "LBSU",
@@ -9400,6 +9786,7 @@ window.CARGARAN_SNAPSHOT = {
   "555": {
    "team": {
     "id": "555",
+    "logoId": "301",
     "name": "San Diego Toreros",
     "short": "San Diego",
     "abbr": "USD",
@@ -9434,6 +9821,7 @@ window.CARGARAN_SNAPSHOT = {
   "556": {
    "team": {
     "id": "556",
+    "logoId": "309",
     "name": "Louisiana Ragin' Cajuns",
     "short": "Louisiana",
     "abbr": "UL",
@@ -9468,6 +9856,7 @@ window.CARGARAN_SNAPSHOT = {
   "557": {
    "team": {
     "id": "557",
+    "logoId": "322",
     "name": "Lafayette Leopards",
     "short": "Lafayette",
     "abbr": "LAF",
@@ -9502,6 +9891,7 @@ window.CARGARAN_SNAPSHOT = {
   "558": {
    "team": {
     "id": "558",
+    "logoId": "324",
     "name": "Coastal Carolina Chanticleers",
     "short": "Coastal",
     "abbr": "CCU",
@@ -9536,6 +9926,7 @@ window.CARGARAN_SNAPSHOT = {
   "559": {
    "team": {
     "id": "559",
+    "logoId": "326",
     "name": "Texas State Bobcats",
     "short": "Texas State",
     "abbr": "TXST",
@@ -9570,6 +9961,7 @@ window.CARGARAN_SNAPSHOT = {
   "560": {
    "team": {
     "id": "560",
+    "logoId": "333",
     "name": "Alabama Crimson Tide",
     "short": "Alabama",
     "abbr": "ALA",
@@ -9610,6 +10002,7 @@ window.CARGARAN_SNAPSHOT = {
   "561": {
    "team": {
     "id": "561",
+    "logoId": "339",
     "name": "Evansville Purple Aces",
     "short": "Evansville",
     "abbr": "EVAN",
@@ -9644,6 +10037,7 @@ window.CARGARAN_SNAPSHOT = {
   "562": {
    "team": {
     "id": "562",
+    "logoId": "344",
     "name": "Mississippi State Bulldogs",
     "short": "Mississippi State",
     "abbr": "MSST",
@@ -9678,6 +10072,7 @@ window.CARGARAN_SNAPSHOT = {
   "563": {
    "team": {
     "id": "563",
+    "logoId": "349",
     "name": "Army Black Knights",
     "short": "Army",
     "abbr": "ARMY",
@@ -9712,6 +10107,7 @@ window.CARGARAN_SNAPSHOT = {
   "564": {
    "team": {
     "id": "564",
+    "logoId": "350",
     "name": "UNC Wilmington Seahawks",
     "short": "UNC Wilmington",
     "abbr": "UNCW",
@@ -9746,6 +10142,7 @@ window.CARGARAN_SNAPSHOT = {
   "565": {
    "team": {
     "id": "565",
+    "logoId": "356",
     "name": "Illinois Fighting Illini",
     "short": "Illinois",
     "abbr": "ILL",
@@ -9780,6 +10177,7 @@ window.CARGARAN_SNAPSHOT = {
   "566": {
    "team": {
     "id": "566",
+    "logoId": "399",
     "name": "UAlbany Great Danes",
     "short": "UAlbany",
     "abbr": "ALB",
@@ -9814,6 +10212,7 @@ window.CARGARAN_SNAPSHOT = {
   "568": {
    "team": {
     "id": "568",
+    "logoId": "2046",
     "name": "Austin Peay Governors",
     "short": "Austin Peay",
     "abbr": "APSU",
@@ -9848,6 +10247,7 @@ window.CARGARAN_SNAPSHOT = {
   "569": {
    "team": {
     "id": "569",
+    "logoId": "2050",
     "name": "Ball State Cardinals",
     "short": "Ball State",
     "abbr": "BALL",
@@ -9882,6 +10282,7 @@ window.CARGARAN_SNAPSHOT = {
   "570": {
    "team": {
     "id": "570",
+    "logoId": "2065",
     "name": "Bethune-Cookman Wildcats",
     "short": "Bethune",
     "abbr": "BCU",
@@ -9916,6 +10317,7 @@ window.CARGARAN_SNAPSHOT = {
   "571": {
    "team": {
     "id": "571",
+    "logoId": "2115",
     "name": "Central Connecticut Blue Devils",
     "short": "C Connecticut",
     "abbr": "CCSU",
@@ -9950,6 +10352,7 @@ window.CARGARAN_SNAPSHOT = {
   "572": {
    "team": {
     "id": "572",
+    "logoId": "2116",
     "name": "UCF Knights",
     "short": "UCF",
     "abbr": "UCF",
@@ -9984,6 +10387,7 @@ window.CARGARAN_SNAPSHOT = {
   "574": {
    "team": {
     "id": "574",
+    "logoId": "2154",
     "name": "Coppin State Eagles",
     "short": "Coppin St",
     "abbr": "COPP",
@@ -10018,6 +10422,7 @@ window.CARGARAN_SNAPSHOT = {
   "575": {
    "team": {
     "id": "575",
+    "logoId": "2226",
     "name": "Florida Atlantic Owls",
     "short": "FAU",
     "abbr": "FAU",
@@ -10052,6 +10457,7 @@ window.CARGARAN_SNAPSHOT = {
   "576": {
    "team": {
     "id": "576",
+    "logoId": "2229",
     "name": "Florida International Panthers",
     "short": "FIU",
     "abbr": "FIU",
@@ -10086,6 +10492,7 @@ window.CARGARAN_SNAPSHOT = {
   "577": {
    "team": {
     "id": "577",
+    "logoId": "2239",
     "name": "Cal State Fullerton Titans",
     "short": "Cal State Fullerton",
     "abbr": "CSUF",
@@ -10120,6 +10527,7 @@ window.CARGARAN_SNAPSHOT = {
   "578": {
    "team": {
     "id": "578",
+    "logoId": "2244",
     "name": "George Mason Patriots",
     "short": "George Mason",
     "abbr": "GMU",
@@ -10154,6 +10562,7 @@ window.CARGARAN_SNAPSHOT = {
   "579": {
    "team": {
     "id": "579",
+    "logoId": "2294",
     "name": "Iowa Hawkeyes",
     "short": "Iowa",
     "abbr": "IOWA",
@@ -10188,6 +10597,7 @@ window.CARGARAN_SNAPSHOT = {
   "580": {
    "team": {
     "id": "580",
+    "logoId": "2305",
     "name": "Kansas Jayhawks",
     "short": "Kansas",
     "abbr": "KU",
@@ -10222,6 +10632,7 @@ window.CARGARAN_SNAPSHOT = {
   "581": {
    "team": {
     "id": "581",
+    "logoId": "2309",
     "name": "Kent State Golden Flashes",
     "short": "Kent State",
     "abbr": "KENT",
@@ -10256,6 +10667,7 @@ window.CARGARAN_SNAPSHOT = {
   "582": {
    "team": {
     "id": "582",
+    "logoId": "2320",
     "name": "Lamar Cardinals",
     "short": "Lamar",
     "abbr": "LAM",
@@ -10290,6 +10702,7 @@ window.CARGARAN_SNAPSHOT = {
   "583": {
    "team": {
     "id": "583",
+    "logoId": "2330",
     "name": "Le Moyne Dolphins",
     "short": "Le Moyne",
     "abbr": "LEM",
@@ -10324,6 +10737,7 @@ window.CARGARAN_SNAPSHOT = {
   "584": {
    "team": {
     "id": "584",
+    "logoId": "2335",
     "name": "Liberty Flames",
     "short": "Liberty",
     "abbr": "LIB",
@@ -10358,6 +10772,7 @@ window.CARGARAN_SNAPSHOT = {
   "585": {
    "team": {
     "id": "585",
+    "logoId": "2348",
     "name": "Louisiana Tech Bulldogs",
     "short": "Louisiana Tech",
     "abbr": "LT",
@@ -10392,6 +10807,7 @@ window.CARGARAN_SNAPSHOT = {
   "586": {
    "team": {
     "id": "586",
+    "logoId": "2351",
     "name": "Loyola Marymount Lions",
     "short": "LMU",
     "abbr": "LMU",
@@ -10426,6 +10842,7 @@ window.CARGARAN_SNAPSHOT = {
   "587": {
    "team": {
     "id": "587",
+    "logoId": "2368",
     "name": "Marist Red Foxes",
     "short": "Marist",
     "abbr": "MRST",
@@ -10460,6 +10877,7 @@ window.CARGARAN_SNAPSHOT = {
   "589": {
    "team": {
     "id": "589",
+    "logoId": "2393",
     "name": "Middle Tennessee Blue Raiders",
     "short": "MTSU",
     "abbr": "MTSU",
@@ -10494,6 +10912,7 @@ window.CARGARAN_SNAPSHOT = {
   "590": {
    "team": {
     "id": "590",
+    "logoId": "2405",
     "name": "Monmouth Hawks",
     "short": "Monmouth",
     "abbr": "MONM",
@@ -10528,6 +10947,7 @@ window.CARGARAN_SNAPSHOT = {
   "592": {
    "team": {
     "id": "592",
+    "logoId": "2429",
     "name": "Charlotte 49ers",
     "short": "Charlotte",
     "abbr": "CLT",
@@ -10562,6 +10982,7 @@ window.CARGARAN_SNAPSHOT = {
   "593": {
    "team": {
     "id": "593",
+    "logoId": "2430",
     "name": "UNC Greensboro Spartans",
     "short": "UNC Greensboro",
     "abbr": "UNCG",
@@ -10596,6 +11017,7 @@ window.CARGARAN_SNAPSHOT = {
   "594": {
    "team": {
     "id": "594",
+    "logoId": "2439",
     "name": "UNLV Rebels",
     "short": "UNLV",
     "abbr": "UNLV",
@@ -10630,6 +11052,7 @@ window.CARGARAN_SNAPSHOT = {
   "595": {
    "team": {
     "id": "595",
+    "logoId": "2440",
     "name": "Nevada Wolf Pack",
     "short": "Nevada",
     "abbr": "NEV",
@@ -10664,6 +11087,7 @@ window.CARGARAN_SNAPSHOT = {
   "597": {
    "team": {
     "id": "597",
+    "logoId": "2463",
     "name": "Cal State Northridge Matadors",
     "short": "CSU Northridge",
     "abbr": "CSUN",
@@ -10698,6 +11122,7 @@ window.CARGARAN_SNAPSHOT = {
   "598": {
    "team": {
     "id": "598",
+    "logoId": "2466",
     "name": "Northwestern State Demons",
     "short": "N'Western St",
     "abbr": "NWST",
@@ -10732,6 +11157,7 @@ window.CARGARAN_SNAPSHOT = {
   "600": {
    "team": {
     "id": "600",
+    "logoId": "2504",
     "name": "Prairie View A&M Lady Panthers",
     "short": "Prairie View",
     "abbr": "PV",
@@ -10766,6 +11192,7 @@ window.CARGARAN_SNAPSHOT = {
   "601": {
    "team": {
     "id": "601",
+    "logoId": "2509",
     "name": "Purdue Boilermakers",
     "short": "Purdue",
     "abbr": "PUR",
@@ -10800,6 +11227,7 @@ window.CARGARAN_SNAPSHOT = {
   "602": {
    "team": {
     "id": "602",
+    "logoId": "2534",
     "name": "Sam Houston Bearkats",
     "short": "Sam Houston",
     "abbr": "SHSU",
@@ -10834,6 +11262,7 @@ window.CARGARAN_SNAPSHOT = {
   "603": {
    "team": {
     "id": "603",
+    "logoId": "2546",
     "name": "Southeast Missouri State Redhawks",
     "short": "SE Missouri",
     "abbr": "SEMO",
@@ -10868,6 +11297,7 @@ window.CARGARAN_SNAPSHOT = {
   "604": {
    "team": {
     "id": "604",
+    "logoId": "2572",
     "name": "Southern Miss Golden Eagles",
     "short": "Southern Miss",
     "abbr": "USM",
@@ -10902,6 +11332,7 @@ window.CARGARAN_SNAPSHOT = {
   "605": {
    "team": {
     "id": "605",
+    "logoId": "2579",
     "name": "South Carolina Gamecocks",
     "short": "South Carolina",
     "abbr": "SC",
@@ -10936,6 +11367,7 @@ window.CARGARAN_SNAPSHOT = {
   "606": {
    "team": {
     "id": "606",
+    "logoId": "2582",
     "name": "Southern Jaguars",
     "short": "Southern",
     "abbr": "SOU",
@@ -10970,6 +11402,7 @@ window.CARGARAN_SNAPSHOT = {
   "607": {
    "team": {
     "id": "607",
+    "logoId": "2599",
     "name": "St. John's Red Storm",
     "short": "St John's",
     "abbr": "SJU",
@@ -11004,6 +11437,7 @@ window.CARGARAN_SNAPSHOT = {
   "608": {
    "team": {
     "id": "608",
+    "logoId": "2619",
     "name": "Stony Brook Seawolves",
     "short": "Stony Brook",
     "abbr": "STBK",
@@ -11038,6 +11472,7 @@ window.CARGARAN_SNAPSHOT = {
   "609": {
    "team": {
     "id": "609",
+    "logoId": "2623",
     "name": "Missouri State Bears",
     "short": "Missouri St",
     "abbr": "MOST",
@@ -11072,6 +11507,7 @@ window.CARGARAN_SNAPSHOT = {
   "611": {
    "team": {
     "id": "611",
+    "logoId": "2633",
     "name": "Tennessee Lady Volunteers",
     "short": "Tennessee",
     "abbr": "TENN",
@@ -11112,6 +11548,7 @@ window.CARGARAN_SNAPSHOT = {
   "612": {
    "team": {
     "id": "612",
+    "logoId": "2640",
     "name": "Texas Southern Tigers",
     "short": "Texas Southern",
     "abbr": "TXSO",
@@ -11146,6 +11583,7 @@ window.CARGARAN_SNAPSHOT = {
   "613": {
    "team": {
     "id": "613",
+    "logoId": "2641",
     "name": "Texas Tech Red Raiders",
     "short": "Texas Tech",
     "abbr": "TTU",
@@ -11186,6 +11624,7 @@ window.CARGARAN_SNAPSHOT = {
   "617": {
    "team": {
     "id": "617",
+    "logoId": "2717",
     "name": "Western Carolina Catamounts",
     "short": "W Carolina",
     "abbr": "WCU",
@@ -11220,6 +11659,7 @@ window.CARGARAN_SNAPSHOT = {
   "618": {
    "team": {
     "id": "618",
+    "logoId": "2724",
     "name": "Wichita State Shockers",
     "short": "Wichita State",
     "abbr": "WICH",
@@ -11254,6 +11694,7 @@ window.CARGARAN_SNAPSHOT = {
   "619": {
    "team": {
     "id": "619",
+    "logoId": "2737",
     "name": "Winthrop Eagles",
     "short": "Winthrop",
     "abbr": "WIN",
@@ -11288,6 +11729,7 @@ window.CARGARAN_SNAPSHOT = {
   "620": {
    "team": {
     "id": "620",
+    "logoId": "2747",
     "name": "Wofford Terriers",
     "short": "Wofford Terriers",
     "abbr": "WOF",
@@ -11322,6 +11764,7 @@ window.CARGARAN_SNAPSHOT = {
   "621": {
    "team": {
     "id": "621",
+    "logoId": "2754",
     "name": "Youngstown State Penguins",
     "short": "Youngstown St",
     "abbr": "YSU",
@@ -11356,6 +11799,7 @@ window.CARGARAN_SNAPSHOT = {
   "622": {
    "team": {
     "id": "622",
+    "logoId": "311",
     "name": "Maine Black Bears",
     "short": "Maine",
     "abbr": "ME",
@@ -11390,6 +11834,7 @@ window.CARGARAN_SNAPSHOT = {
   "623": {
    "team": {
     "id": "623",
+    "logoId": "2016",
     "name": "Alcorn State Braves",
     "short": "Alcorn St",
     "abbr": "ALCN",
@@ -11424,6 +11869,7 @@ window.CARGARAN_SNAPSHOT = {
   "625": {
    "team": {
     "id": "625",
+    "logoId": "2057",
     "name": "Belmont Bruins",
     "short": "Belmont",
     "abbr": "BEL",
@@ -11458,6 +11904,7 @@ window.CARGARAN_SNAPSHOT = {
   "628": {
    "team": {
     "id": "628",
+    "logoId": "2363",
     "name": "Manhattan Jaspers",
     "short": "Manhattan",
     "abbr": "MAN",
@@ -11492,6 +11939,7 @@ window.CARGARAN_SNAPSHOT = {
   "629": {
    "team": {
     "id": "629",
+    "logoId": "2529",
     "name": "Sacred Heart Pioneers",
     "short": "Sacred Heart",
     "abbr": "SHU",
@@ -11526,6 +11974,7 @@ window.CARGARAN_SNAPSHOT = {
   "631": {
    "team": {
     "id": "631",
+    "logoId": "2550",
     "name": "Seton Hall Pirates",
     "short": "Seton Hall",
     "abbr": "HALL",
@@ -11560,6 +12009,7 @@ window.CARGARAN_SNAPSHOT = {
   "632": {
    "team": {
     "id": "632",
+    "logoId": "2653",
     "name": "Troy Trojans",
     "short": "Troy",
     "abbr": "TROY",
@@ -11594,6 +12044,7 @@ window.CARGARAN_SNAPSHOT = {
   "634": {
    "team": {
     "id": "634",
+    "logoId": "2026",
     "name": "App State Mountaineers",
     "short": "App State",
     "abbr": "APP",
@@ -11628,6 +12079,7 @@ window.CARGARAN_SNAPSHOT = {
   "635": {
    "team": {
     "id": "635",
+    "logoId": "2433",
     "name": "UL Monroe Warhawks",
     "short": "UL Monroe",
     "abbr": "ULM",
@@ -11662,6 +12114,7 @@ window.CARGARAN_SNAPSHOT = {
   "636": {
    "team": {
     "id": "636",
+    "logoId": "2483",
     "name": "Oregon Ducks",
     "short": "Oregon",
     "abbr": "ORE",
@@ -11702,6 +12155,7 @@ window.CARGARAN_SNAPSHOT = {
   "637": {
    "team": {
     "id": "637",
+    "logoId": "2535",
     "name": "Samford Bulldogs",
     "short": "Samford",
     "abbr": "SAM",
@@ -11736,6 +12190,7 @@ window.CARGARAN_SNAPSHOT = {
   "638": {
    "team": {
     "id": "638",
+    "logoId": "171",
     "name": "Columbia Lions",
     "short": "Columbia",
     "abbr": "COLU",
@@ -11770,6 +12225,7 @@ window.CARGARAN_SNAPSHOT = {
   "639": {
    "team": {
     "id": "639",
+    "logoId": "2296",
     "name": "Jackson State Tigers",
     "short": "Jackson St",
     "abbr": "JKST",
@@ -11804,6 +12260,7 @@ window.CARGARAN_SNAPSHOT = {
   "642": {
    "team": {
     "id": "642",
+    "logoId": "2287",
     "name": "Illinois State Redbirds",
     "short": "Illinois St",
     "abbr": "ILST",
@@ -11838,6 +12295,7 @@ window.CARGARAN_SNAPSHOT = {
   "644": {
    "team": {
     "id": "644",
+    "logoId": "2540",
     "name": "UC Santa Barbara Gauchos",
     "short": "Santa Barbara",
     "abbr": "UCSB",
@@ -11872,6 +12330,7 @@ window.CARGARAN_SNAPSHOT = {
   "645": {
    "team": {
     "id": "645",
+    "logoId": "526",
     "name": "Florida Gulf Coast Eagles",
     "short": "FGCU",
     "abbr": "FGCU",
@@ -11906,6 +12365,7 @@ window.CARGARAN_SNAPSHOT = {
   "646": {
    "team": {
     "id": "646",
+    "logoId": "2066",
     "name": "Binghamton Bearcats",
     "short": "Binghamton",
     "abbr": "BING",
@@ -11940,6 +12400,7 @@ window.CARGARAN_SNAPSHOT = {
   "647": {
    "team": {
     "id": "647",
+    "logoId": "2097",
     "name": "Campbell Fighting Camels",
     "short": "Campbell",
     "abbr": "CAM",
@@ -11974,6 +12435,7 @@ window.CARGARAN_SNAPSHOT = {
   "648": {
    "team": {
     "id": "648",
+    "logoId": "84",
     "name": "Indiana Hoosiers",
     "short": "Indiana",
     "abbr": "IU",
@@ -12008,6 +12470,7 @@ window.CARGARAN_SNAPSHOT = {
   "649": {
    "team": {
     "id": "649",
+    "logoId": "2382",
     "name": "Mercer Bears",
     "short": "Mercer",
     "abbr": "MER",
@@ -12042,6 +12505,7 @@ window.CARGARAN_SNAPSHOT = {
   "650": {
    "team": {
     "id": "650",
+    "logoId": "2454",
     "name": "North Florida Ospreys",
     "short": "North Florida",
     "abbr": "UNF",
@@ -12076,6 +12540,7 @@ window.CARGARAN_SNAPSHOT = {
   "651": {
    "team": {
     "id": "651",
+    "logoId": "2636",
     "name": "UTSA Roadrunners",
     "short": "UTSA",
     "abbr": "UTSA",
@@ -12110,6 +12575,7 @@ window.CARGARAN_SNAPSHOT = {
   "652": {
    "team": {
     "id": "652",
+    "logoId": "2099",
     "name": "Canisius Golden Griffins",
     "short": "Canisius",
     "abbr": "CAN",
@@ -12144,6 +12610,7 @@ window.CARGARAN_SNAPSHOT = {
   "653": {
    "team": {
     "id": "653",
+    "logoId": "2803",
     "name": "Bryant Bulldogs",
     "short": "Bryant",
     "abbr": "BRY",
@@ -12178,6 +12645,7 @@ window.CARGARAN_SNAPSHOT = {
   "654": {
    "team": {
     "id": "654",
+    "logoId": "139",
     "name": "Saint Louis Billikens",
     "short": "Saint Louis",
     "abbr": "SLU",
@@ -12212,6 +12680,7 @@ window.CARGARAN_SNAPSHOT = {
   "655": {
    "team": {
     "id": "655",
+    "logoId": "2571",
     "name": "South Dakota State Jackrabbits",
     "short": "S Dakota St",
     "abbr": "SDST",
@@ -12246,6 +12715,7 @@ window.CARGARAN_SNAPSHOT = {
   "656": {
    "team": {
     "id": "656",
+    "logoId": "2674",
     "name": "Valparaiso VALPARAISO",
     "short": "Valparaiso",
     "abbr": "VAL",
@@ -12280,6 +12750,7 @@ window.CARGARAN_SNAPSHOT = {
   "657": {
    "team": {
     "id": "657",
+    "logoId": "2210",
     "name": "Elon Phoenix",
     "short": "Elon",
     "abbr": "ELON",
@@ -12314,6 +12785,7 @@ window.CARGARAN_SNAPSHOT = {
   "658": {
    "team": {
     "id": "658",
+    "logoId": "2193",
     "name": "East Tennessee State Buccaneers",
     "short": "ETSU",
     "abbr": "ETSU",
@@ -12348,6 +12820,7 @@ window.CARGARAN_SNAPSHOT = {
   "659": {
    "team": {
     "id": "659",
+    "logoId": "119",
     "name": "Towson Tigers",
     "short": "Towson",
     "abbr": "TOW",
@@ -12382,6 +12855,7 @@ window.CARGARAN_SNAPSHOT = {
   "660": {
    "team": {
     "id": "660",
+    "logoId": "2110",
     "name": "Central Arkansas Bears",
     "short": "C Arkansas",
     "abbr": "CARK",
@@ -12416,6 +12890,7 @@ window.CARGARAN_SNAPSHOT = {
   "661": {
    "team": {
     "id": "661",
+    "logoId": "338",
     "name": "Kennesaw State Owls",
     "short": "Kennesaw St",
     "abbr": "KENN",
@@ -12450,6 +12925,7 @@ window.CARGARAN_SNAPSHOT = {
   "662": {
    "team": {
     "id": "662",
+    "logoId": "282",
     "name": "Indiana State Sycamores",
     "short": "Indiana St",
     "abbr": "INST",
@@ -12484,6 +12960,7 @@ window.CARGARAN_SNAPSHOT = {
   "663": {
    "team": {
     "id": "663",
+    "logoId": "2545",
     "name": "Southeastern Louisiana Lady Lions",
     "short": "Southeastern Louisiana",
     "abbr": "SELA",
@@ -12518,6 +12995,7 @@ window.CARGARAN_SNAPSHOT = {
   "664": {
    "team": {
     "id": "664",
+    "logoId": "2449",
     "name": "North Dakota State Bison",
     "short": "N Dakota St",
     "abbr": "NDSU",
@@ -12552,6 +13030,7 @@ window.CARGARAN_SNAPSHOT = {
   "665": {
    "team": {
     "id": "665",
+    "logoId": "2561",
     "name": "Siena Saints",
     "short": "Siena",
     "abbr": "SIE",
@@ -12586,6 +13065,7 @@ window.CARGARAN_SNAPSHOT = {
   "667": {
    "team": {
     "id": "667",
+    "logoId": "2083",
     "name": "Bucknell Bison",
     "short": "Bucknell",
     "abbr": "BUCK",
@@ -12620,6 +13100,7 @@ window.CARGARAN_SNAPSHOT = {
   "668": {
    "team": {
     "id": "668",
+    "logoId": "16",
     "name": "Sacramento State Hornets",
     "short": "Sacramento St",
     "abbr": "SAC",
@@ -12654,6 +13135,7 @@ window.CARGARAN_SNAPSHOT = {
   "669": {
    "team": {
     "id": "669",
+    "logoId": "2000",
     "name": "Abilene Christian Wildcats",
     "short": "Abilene Chrstn",
     "abbr": "ACU",
@@ -12688,6 +13170,7 @@ window.CARGARAN_SNAPSHOT = {
   "670": {
    "team": {
     "id": "670",
+    "logoId": "2006",
     "name": "Akron Zips",
     "short": "Akron",
     "abbr": "AKR",
@@ -12722,6 +13205,7 @@ window.CARGARAN_SNAPSHOT = {
   "671": {
    "team": {
     "id": "671",
+    "logoId": "2010",
     "name": "Alabama A&M Bulldogs",
     "short": "Alabama A&M",
     "abbr": "AAMU",
@@ -12756,6 +13240,7 @@ window.CARGARAN_SNAPSHOT = {
   "672": {
    "team": {
     "id": "672",
+    "logoId": "2011",
     "name": "Alabama State Hornets",
     "short": "Alabama St",
     "abbr": "ALST",
@@ -12790,6 +13275,7 @@ window.CARGARAN_SNAPSHOT = {
   "675": {
    "team": {
     "id": "675",
+    "logoId": "2029",
     "name": "Arkansas-Pine Bluff Golden Lions",
     "short": "AR-Pine Bluff",
     "abbr": "UAPB",
@@ -12824,6 +13310,7 @@ window.CARGARAN_SNAPSHOT = {
   "676": {
    "team": {
     "id": "676",
+    "logoId": "68",
     "name": "Boise State Broncos",
     "short": "Boise St",
     "abbr": "BOIS",
@@ -12858,6 +13345,7 @@ window.CARGARAN_SNAPSHOT = {
   "677": {
    "team": {
     "id": "677",
+    "logoId": "104",
     "name": "Boston University Terriers",
     "short": "Boston University",
     "abbr": "BU",
@@ -12892,6 +13380,7 @@ window.CARGARAN_SNAPSHOT = {
   "678": {
    "team": {
     "id": "678",
+    "logoId": "71",
     "name": "Bradley Braves",
     "short": "Bradley",
     "abbr": "BRAD",
@@ -12926,6 +13415,7 @@ window.CARGARAN_SNAPSHOT = {
   "679": {
    "team": {
     "id": "679",
+    "logoId": "2084",
     "name": "Buffalo Bulls",
     "short": "Buffalo",
     "abbr": "BUFF",
@@ -12960,6 +13450,7 @@ window.CARGARAN_SNAPSHOT = {
   "680": {
    "team": {
     "id": "680",
+    "logoId": "2086",
     "name": "Butler Bulldogs",
     "short": "Butler",
     "abbr": "BUT",
@@ -12994,6 +13485,7 @@ window.CARGARAN_SNAPSHOT = {
   "681": {
    "team": {
     "id": "681",
+    "logoId": "2934",
     "name": "Cal State Bakersfield Roadrunners",
     "short": "Bakersfield",
     "abbr": "CSUB",
@@ -13028,6 +13520,7 @@ window.CARGARAN_SNAPSHOT = {
   "682": {
    "team": {
     "id": "682",
+    "logoId": "2117",
     "name": "Central Michigan Chippewas",
     "short": "C Michigan",
     "abbr": "CMU",
@@ -13062,6 +13555,7 @@ window.CARGARAN_SNAPSHOT = {
   "683": {
    "team": {
     "id": "683",
+    "logoId": "2127",
     "name": "Charleston Southern Buccaneers",
     "short": "Charleston So",
     "abbr": "CHSO",
@@ -13096,6 +13590,7 @@ window.CARGARAN_SNAPSHOT = {
   "684": {
    "team": {
     "id": "684",
+    "logoId": "236",
     "name": "Chattanooga Mocs",
     "short": "Chattanooga",
     "abbr": "UTC",
@@ -13130,6 +13625,7 @@ window.CARGARAN_SNAPSHOT = {
   "687": {
    "team": {
     "id": "687",
+    "logoId": "2142",
     "name": "Colgate Raiders",
     "short": "Colgate",
     "abbr": "COLG",
@@ -13164,6 +13660,7 @@ window.CARGARAN_SNAPSHOT = {
   "689": {
    "team": {
     "id": "689",
+    "logoId": "36",
     "name": "Colorado State Rams",
     "short": "Colorado St",
     "abbr": "CSU",
@@ -13198,6 +13695,7 @@ window.CARGARAN_SNAPSHOT = {
   "690": {
    "team": {
     "id": "690",
+    "logoId": "172",
     "name": "Cornell Big Red",
     "short": "Cornell",
     "abbr": "COR",
@@ -13232,6 +13730,7 @@ window.CARGARAN_SNAPSHOT = {
   "692": {
    "team": {
     "id": "692",
+    "logoId": "2168",
     "name": "Dayton Flyers",
     "short": "Dayton",
     "abbr": "DAY",
@@ -13266,6 +13765,7 @@ window.CARGARAN_SNAPSHOT = {
   "693": {
    "team": {
     "id": "693",
+    "logoId": "48",
     "name": "Delaware Blue Hens",
     "short": "Delaware",
     "abbr": "DEL",
@@ -13300,6 +13800,7 @@ window.CARGARAN_SNAPSHOT = {
   "694": {
    "team": {
     "id": "694",
+    "logoId": "2169",
     "name": "Delaware State Hornets",
     "short": "Delaware St",
     "abbr": "DSU",
@@ -13334,6 +13835,7 @@ window.CARGARAN_SNAPSHOT = {
   "696": {
    "team": {
     "id": "696",
+    "logoId": "305",
     "name": "DePaul Blue Demons",
     "short": "DePaul",
     "abbr": "DEP",
@@ -13368,6 +13870,7 @@ window.CARGARAN_SNAPSHOT = {
   "697": {
    "team": {
     "id": "697",
+    "logoId": "2174",
     "name": "Detroit Mercy Titans",
     "short": "Detroit Mercy",
     "abbr": "DETM",
@@ -13402,6 +13905,7 @@ window.CARGARAN_SNAPSHOT = {
   "698": {
    "team": {
     "id": "698",
+    "logoId": "2181",
     "name": "Drake Bulldogs",
     "short": "Drake",
     "abbr": "DRKE",
@@ -13436,6 +13940,7 @@ window.CARGARAN_SNAPSHOT = {
   "699": {
    "team": {
     "id": "699",
+    "logoId": "2182",
     "name": "Drexel Dragons",
     "short": "Drexel",
     "abbr": "DREX",
@@ -13470,6 +13975,7 @@ window.CARGARAN_SNAPSHOT = {
   "701": {
    "team": {
     "id": "701",
+    "logoId": "2197",
     "name": "Eastern Illinois Panthers",
     "short": "Eastern Illinois",
     "abbr": "EIU",
@@ -13504,6 +14010,7 @@ window.CARGARAN_SNAPSHOT = {
   "702": {
    "team": {
     "id": "702",
+    "logoId": "2198",
     "name": "Eastern Kentucky Colonels",
     "short": "E Kentucky",
     "abbr": "EKU",
@@ -13538,6 +14045,7 @@ window.CARGARAN_SNAPSHOT = {
   "705": {
    "team": {
     "id": "705",
+    "logoId": "2217",
     "name": "Fairfield Stags",
     "short": "Fairfield",
     "abbr": "FAIR",
@@ -13572,6 +14080,7 @@ window.CARGARAN_SNAPSHOT = {
   "706": {
    "team": {
     "id": "706",
+    "logoId": "161",
     "name": "Fairleigh Dickinson Knights",
     "short": "FDU",
     "abbr": "FDU",
@@ -13606,6 +14115,7 @@ window.CARGARAN_SNAPSHOT = {
   "707": {
    "team": {
     "id": "707",
+    "logoId": "50",
     "name": "Florida A&M Rattlers",
     "short": "Florida A&M",
     "abbr": "FAMU",
@@ -13640,6 +14150,7 @@ window.CARGARAN_SNAPSHOT = {
   "708": {
    "team": {
     "id": "708",
+    "logoId": "2230",
     "name": "Fordham Rams",
     "short": "Fordham",
     "abbr": "FOR",
@@ -13674,6 +14185,7 @@ window.CARGARAN_SNAPSHOT = {
   "709": {
    "team": {
     "id": "709",
+    "logoId": "231",
     "name": "Furman Paladins",
     "short": "Furman",
     "abbr": "FUR",
@@ -13708,6 +14220,7 @@ window.CARGARAN_SNAPSHOT = {
   "710": {
    "team": {
     "id": "710",
+    "logoId": "2241",
     "name": "Gardner-Webb Runnin' Bulldogs",
     "short": "Gardner-Webb",
     "abbr": "GWEB",
@@ -13742,6 +14255,7 @@ window.CARGARAN_SNAPSHOT = {
   "711": {
    "team": {
     "id": "711",
+    "logoId": "46",
     "name": "Georgetown Hoyas",
     "short": "Georgetown",
     "abbr": "GTWN",
@@ -13776,6 +14290,7 @@ window.CARGARAN_SNAPSHOT = {
   "712": {
    "team": {
     "id": "712",
+    "logoId": "2247",
     "name": "Georgia State Panthers",
     "short": "Georgia St",
     "abbr": "GAST",
@@ -13810,6 +14325,7 @@ window.CARGARAN_SNAPSHOT = {
   "713": {
    "team": {
     "id": "713",
+    "logoId": "2755",
     "name": "Grambling Tigers",
     "short": "Grambling",
     "abbr": "GRAM",
@@ -13844,6 +14360,7 @@ window.CARGARAN_SNAPSHOT = {
   "714": {
    "team": {
     "id": "714",
+    "logoId": "2253",
     "name": "Grand Canyon Lopes",
     "short": "Grand Canyon",
     "abbr": "GCU",
@@ -13878,6 +14395,7 @@ window.CARGARAN_SNAPSHOT = {
   "715": {
    "team": {
     "id": "715",
+    "logoId": "2739",
     "name": "Green Bay Phoenix",
     "short": "Green Bay",
     "abbr": "GB",
@@ -13912,6 +14430,7 @@ window.CARGARAN_SNAPSHOT = {
   "716": {
    "team": {
     "id": "716",
+    "logoId": "2261",
     "name": "Hampton Pirates",
     "short": "Hampton",
     "abbr": "HAMP",
@@ -13946,6 +14465,7 @@ window.CARGARAN_SNAPSHOT = {
   "717": {
    "team": {
     "id": "717",
+    "logoId": "108",
     "name": "Harvard Crimson",
     "short": "Harvard",
     "abbr": "HARV",
@@ -13980,6 +14500,7 @@ window.CARGARAN_SNAPSHOT = {
   "719": {
    "team": {
     "id": "719",
+    "logoId": "2275",
     "name": "Hofstra Pride",
     "short": "Hofstra",
     "abbr": "HOF",
@@ -14014,6 +14535,7 @@ window.CARGARAN_SNAPSHOT = {
   "720": {
    "team": {
     "id": "720",
+    "logoId": "107",
     "name": "Holy Cross Crusaders",
     "short": "Holy Cross",
     "abbr": "HC",
@@ -14048,6 +14570,7 @@ window.CARGARAN_SNAPSHOT = {
   "721": {
    "team": {
     "id": "721",
+    "logoId": "2277",
     "name": "Houston Christian Huskies",
     "short": "Hou Christian",
     "abbr": "HCU",
@@ -14082,6 +14605,7 @@ window.CARGARAN_SNAPSHOT = {
   "722": {
    "team": {
     "id": "722",
+    "logoId": "47",
     "name": "Howard Bison",
     "short": "Howard",
     "abbr": "HOW",
@@ -14116,6 +14640,7 @@ window.CARGARAN_SNAPSHOT = {
   "724": {
    "team": {
     "id": "724",
+    "logoId": "304",
     "name": "Idaho State Bengals",
     "short": "Idaho State",
     "abbr": "IDST",
@@ -14150,6 +14675,7 @@ window.CARGARAN_SNAPSHOT = {
   "725": {
    "team": {
     "id": "725",
+    "logoId": "2916",
     "name": "Incarnate Word Cardinals",
     "short": "Incarnate Word",
     "abbr": "UIW",
@@ -14184,6 +14710,7 @@ window.CARGARAN_SNAPSHOT = {
   "726": {
    "team": {
     "id": "726",
+    "logoId": "314",
     "name": "Iona Gaels",
     "short": "Iona",
     "abbr": "IONA",
@@ -14218,6 +14745,7 @@ window.CARGARAN_SNAPSHOT = {
   "727": {
    "team": {
     "id": "727",
+    "logoId": "66",
     "name": "Iowa State Cyclones",
     "short": "Iowa State",
     "abbr": "ISU",
@@ -14252,6 +14780,7 @@ window.CARGARAN_SNAPSHOT = {
   "729": {
    "team": {
     "id": "729",
+    "logoId": "85",
     "name": "IU Indianapolis Jaguars",
     "short": "IU Indy",
     "abbr": "IUIN",
@@ -14286,6 +14815,7 @@ window.CARGARAN_SNAPSHOT = {
   "731": {
    "team": {
     "id": "731",
+    "logoId": "2329",
     "name": "Lehigh Mountain Hawks",
     "short": "Lehigh",
     "abbr": "LEH",
@@ -14320,6 +14850,7 @@ window.CARGARAN_SNAPSHOT = {
   "732": {
    "team": {
     "id": "732",
+    "logoId": "288",
     "name": "Lipscomb Bisons",
     "short": "Lipscomb",
     "abbr": "LIP",
@@ -14354,6 +14885,7 @@ window.CARGARAN_SNAPSHOT = {
   "733": {
    "team": {
     "id": "733",
+    "logoId": "112358",
     "name": "Long Island University Sharks",
     "short": "Long Island",
     "abbr": "LIU",
@@ -14388,6 +14920,7 @@ window.CARGARAN_SNAPSHOT = {
   "734": {
    "team": {
     "id": "734",
+    "logoId": "2344",
     "name": "Longwood Lancers",
     "short": "Longwood",
     "abbr": "LONG",
@@ -14422,6 +14955,7 @@ window.CARGARAN_SNAPSHOT = {
   "735": {
    "team": {
     "id": "735",
+    "logoId": "2350",
     "name": "Loyola Chicago Ramblers",
     "short": "Loyola Chicago",
     "abbr": "LUC",
@@ -14456,6 +14990,7 @@ window.CARGARAN_SNAPSHOT = {
   "738": {
    "team": {
     "id": "738",
+    "logoId": "276",
     "name": "Marshall Thundering Herd",
     "short": "Marshall",
     "abbr": "MRSH",
@@ -14490,6 +15025,7 @@ window.CARGARAN_SNAPSHOT = {
   "739": {
    "team": {
     "id": "739",
+    "logoId": "2379",
     "name": "Maryland Eastern Shore Hawks",
     "short": "MD Eastern",
     "abbr": "UMES",
@@ -14524,6 +15060,7 @@ window.CARGARAN_SNAPSHOT = {
   "740": {
    "team": {
     "id": "740",
+    "logoId": "113",
     "name": "Massachusetts Minutemen",
     "short": "UMass",
     "abbr": "MASS",
@@ -14558,6 +15095,7 @@ window.CARGARAN_SNAPSHOT = {
   "741": {
    "team": {
     "id": "741",
+    "logoId": "2377",
     "name": "McNeese Cowgirls",
     "short": "McNeese",
     "abbr": "MCN",
@@ -14592,6 +15130,7 @@ window.CARGARAN_SNAPSHOT = {
   "742": {
    "team": {
     "id": "742",
+    "logoId": "2400",
     "name": "Mississippi Valley State Delta Devils",
     "short": "Miss Valley St",
     "abbr": "MVSU",
@@ -14626,6 +15165,7 @@ window.CARGARAN_SNAPSHOT = {
   "743": {
    "team": {
     "id": "743",
+    "logoId": "149",
     "name": "Montana Grizzlies",
     "short": "Montana",
     "abbr": "MONT",
@@ -14660,6 +15200,7 @@ window.CARGARAN_SNAPSHOT = {
   "745": {
    "team": {
     "id": "745",
+    "logoId": "2413",
     "name": "Morehead State Eagles",
     "short": "Morehead St",
     "abbr": "MORE",
@@ -14694,6 +15235,7 @@ window.CARGARAN_SNAPSHOT = {
   "746": {
    "team": {
     "id": "746",
+    "logoId": "2415",
     "name": "Morgan State Bears",
     "short": "Morgan St",
     "abbr": "MORG",
@@ -14728,6 +15270,7 @@ window.CARGARAN_SNAPSHOT = {
   "747": {
    "team": {
     "id": "747",
+    "logoId": "116",
     "name": "Mount St. Mary's Mountaineers",
     "short": "Mount St Marys",
     "abbr": "MSM",
@@ -14762,6 +15305,7 @@ window.CARGARAN_SNAPSHOT = {
   "748": {
    "team": {
     "id": "748",
+    "logoId": "93",
     "name": "Murray State Racers",
     "short": "Murray St",
     "abbr": "MUR",
@@ -14796,6 +15340,7 @@ window.CARGARAN_SNAPSHOT = {
   "750": {
    "team": {
     "id": "750",
+    "logoId": "2437",
     "name": "Omaha Mavericks",
     "short": "Omaha",
     "abbr": "OMA",
@@ -14830,6 +15375,7 @@ window.CARGARAN_SNAPSHOT = {
   "752": {
    "team": {
     "id": "752",
+    "logoId": "315",
     "name": "Niagara Purple Eagles",
     "short": "Niagara",
     "abbr": "NIA",
@@ -14864,6 +15410,7 @@ window.CARGARAN_SNAPSHOT = {
   "753": {
    "team": {
     "id": "753",
+    "logoId": "2447",
     "name": "Nicholls Colonels",
     "short": "Nicholls",
     "abbr": "NICH",
@@ -14898,6 +15445,7 @@ window.CARGARAN_SNAPSHOT = {
   "754": {
    "team": {
     "id": "754",
+    "logoId": "2450",
     "name": "Norfolk State Spartans",
     "short": "Norfolk St",
     "abbr": "NORF",
@@ -14932,6 +15480,7 @@ window.CARGARAN_SNAPSHOT = {
   "755": {
    "team": {
     "id": "755",
+    "logoId": "2448",
     "name": "North Carolina A&T Aggies",
     "short": "NC A&T",
     "abbr": "NCAT",
@@ -14966,6 +15515,7 @@ window.CARGARAN_SNAPSHOT = {
   "756": {
    "team": {
     "id": "756",
+    "logoId": "2428",
     "name": "North Carolina Central Eagles",
     "short": "NC Central",
     "abbr": "NCCU",
@@ -15000,6 +15550,7 @@ window.CARGARAN_SNAPSHOT = {
   "757": {
    "team": {
     "id": "757",
+    "logoId": "155",
     "name": "North Dakota Fighting Hawks",
     "short": "North Dakota",
     "abbr": "UND",
@@ -15034,6 +15585,7 @@ window.CARGARAN_SNAPSHOT = {
   "758": {
    "team": {
     "id": "758",
+    "logoId": "249",
     "name": "North Texas Mean Green",
     "short": "North Texas",
     "abbr": "UNT",
@@ -15068,6 +15620,7 @@ window.CARGARAN_SNAPSHOT = {
   "761": {
    "team": {
     "id": "761",
+    "logoId": "2458",
     "name": "Northern Colorado Bears",
     "short": "N Colorado",
     "abbr": "UNCO",
@@ -15102,6 +15655,7 @@ window.CARGARAN_SNAPSHOT = {
   "762": {
    "team": {
     "id": "762",
+    "logoId": "2459",
     "name": "Northern Illinois Huskies",
     "short": "N Illinois",
     "abbr": "NIU",
@@ -15136,6 +15690,7 @@ window.CARGARAN_SNAPSHOT = {
   "763": {
    "team": {
     "id": "763",
+    "logoId": "2460",
     "name": "Northern Iowa Panthers",
     "short": "Northern Iowa",
     "abbr": "UNI",
@@ -15170,6 +15725,7 @@ window.CARGARAN_SNAPSHOT = {
   "764": {
    "team": {
     "id": "764",
+    "logoId": "94",
     "name": "Northern Kentucky Norse",
     "short": "Northern Kentucky",
     "abbr": "NKU",
@@ -15204,6 +15760,7 @@ window.CARGARAN_SNAPSHOT = {
   "765": {
    "team": {
     "id": "765",
+    "logoId": "77",
     "name": "Northwestern Wildcats",
     "short": "Northwestern",
     "abbr": "NU",
@@ -15238,6 +15795,7 @@ window.CARGARAN_SNAPSHOT = {
   "766": {
    "team": {
     "id": "766",
+    "logoId": "2473",
     "name": "Oakland Golden Grizzlies",
     "short": "Oakland",
     "abbr": "OAK",
@@ -15272,6 +15830,7 @@ window.CARGARAN_SNAPSHOT = {
   "767": {
    "team": {
     "id": "767",
+    "logoId": "279",
     "name": "Pacific Tigers",
     "short": "Pacific",
     "abbr": "PAC",
@@ -15306,6 +15865,7 @@ window.CARGARAN_SNAPSHOT = {
   "768": {
    "team": {
     "id": "768",
+    "logoId": "213",
     "name": "Penn State Nittany Lions",
     "short": "Penn State",
     "abbr": "PSU",
@@ -15340,6 +15900,7 @@ window.CARGARAN_SNAPSHOT = {
   "769": {
    "team": {
     "id": "769",
+    "logoId": "219",
     "name": "Pennsylvania Quakers",
     "short": "Penn",
     "abbr": "PENN",
@@ -15374,6 +15935,7 @@ window.CARGARAN_SNAPSHOT = {
   "771": {
    "team": {
     "id": "771",
+    "logoId": "2502",
     "name": "Portland State Vikings",
     "short": "Portland St",
     "abbr": "PRST",
@@ -15408,6 +15970,7 @@ window.CARGARAN_SNAPSHOT = {
   "772": {
    "team": {
     "id": "772",
+    "logoId": "2506",
     "name": "Presbyterian Blue Hose",
     "short": "Presbyterian",
     "abbr": "PRES",
@@ -15442,6 +16005,7 @@ window.CARGARAN_SNAPSHOT = {
   "773": {
    "team": {
     "id": "773",
+    "logoId": "2507",
     "name": "Providence Friars",
     "short": "Providence",
     "abbr": "PROV",
@@ -15476,6 +16040,7 @@ window.CARGARAN_SNAPSHOT = {
   "774": {
    "team": {
     "id": "774",
+    "logoId": "2514",
     "name": "Quinnipiac Bobcats",
     "short": "Quinnipiac",
     "abbr": "QUIN",
@@ -15510,6 +16075,7 @@ window.CARGARAN_SNAPSHOT = {
   "775": {
    "team": {
     "id": "775",
+    "logoId": "2515",
     "name": "Radford Highlanders",
     "short": "Radford",
     "abbr": "RAD",
@@ -15544,6 +16110,7 @@ window.CARGARAN_SNAPSHOT = {
   "776": {
    "team": {
     "id": "776",
+    "logoId": "227",
     "name": "Rhode Island Rams",
     "short": "Rhode Island",
     "abbr": "URI",
@@ -15578,6 +16145,7 @@ window.CARGARAN_SNAPSHOT = {
   "777": {
    "team": {
     "id": "777",
+    "logoId": "2520",
     "name": "Rider Broncs",
     "short": "Rider",
     "abbr": "RID",
@@ -15612,6 +16180,7 @@ window.CARGARAN_SNAPSHOT = {
   "778": {
    "team": {
     "id": "778",
+    "logoId": "2523",
     "name": "Robert Morris Colonials",
     "short": "Robert Morris",
     "abbr": "RMU",
@@ -15646,6 +16215,7 @@ window.CARGARAN_SNAPSHOT = {
   "779": {
    "team": {
     "id": "779",
+    "logoId": "2603",
     "name": "Saint Joseph's Hawks",
     "short": "Saint Joseph's",
     "abbr": "JOES",
@@ -15680,6 +16250,7 @@ window.CARGARAN_SNAPSHOT = {
   "780": {
    "team": {
     "id": "780",
+    "logoId": "2608",
     "name": "Saint Mary's Gaels",
     "short": "Saint Mary's",
     "abbr": "SMC",
@@ -15714,6 +16285,7 @@ window.CARGARAN_SNAPSHOT = {
   "781": {
    "team": {
     "id": "781",
+    "logoId": "2541",
     "name": "Santa Clara Broncos",
     "short": "Santa Clara",
     "abbr": "SCU",
@@ -15748,6 +16320,7 @@ window.CARGARAN_SNAPSHOT = {
   "782": {
    "team": {
     "id": "782",
+    "logoId": "2547",
     "name": "Seattle U Redhawks",
     "short": "Seattle U",
     "abbr": "SEA",
@@ -15782,6 +16355,7 @@ window.CARGARAN_SNAPSHOT = {
   "783": {
    "team": {
     "id": "783",
+    "logoId": "2565",
     "name": "SIU Edwardsville Cougars",
     "short": "SIUE",
     "abbr": "SIUE",
@@ -15816,6 +16390,7 @@ window.CARGARAN_SNAPSHOT = {
   "784": {
    "team": {
     "id": "784",
+    "logoId": "2569",
     "name": "South Carolina State Bulldogs",
     "short": "SC State",
     "abbr": "SCST",
@@ -15850,6 +16425,7 @@ window.CARGARAN_SNAPSHOT = {
   "785": {
    "team": {
     "id": "785",
+    "logoId": "233",
     "name": "South Dakota Coyotes",
     "short": "South Dakota",
     "abbr": "SDAK",
@@ -15884,6 +16460,7 @@ window.CARGARAN_SNAPSHOT = {
   "786": {
    "team": {
     "id": "786",
+    "logoId": "79",
     "name": "Southern Illinois Salukis",
     "short": "S Illinois",
     "abbr": "SIU",
@@ -15918,6 +16495,7 @@ window.CARGARAN_SNAPSHOT = {
   "788": {
    "team": {
     "id": "788",
+    "logoId": "253",
     "name": "Southern Utah Thunderbirds",
     "short": "Southern Utah",
     "abbr": "SUU",
@@ -15952,6 +16530,7 @@ window.CARGARAN_SNAPSHOT = {
   "790": {
    "team": {
     "id": "790",
+    "logoId": "2598",
     "name": "Saint Francis Red Flash",
     "short": "Saint Francis",
     "abbr": "SFPA",
@@ -15986,6 +16565,7 @@ window.CARGARAN_SNAPSHOT = {
   "791": {
    "team": {
     "id": "791",
+    "logoId": "2612",
     "name": "Saint Peter's Peacocks",
     "short": "Saint Peter's",
     "abbr": "SPU",
@@ -16020,6 +16600,7 @@ window.CARGARAN_SNAPSHOT = {
   "792": {
    "team": {
     "id": "792",
+    "logoId": "2617",
     "name": "Stephen F. Austin Lumberjacks",
     "short": "SF Austin",
     "abbr": "SFA",
@@ -16054,6 +16635,7 @@ window.CARGARAN_SNAPSHOT = {
   "793": {
    "team": {
     "id": "793",
+    "logoId": "183",
     "name": "Syracuse Orange",
     "short": "Syracuse",
     "abbr": "SYR",
@@ -16088,6 +16670,7 @@ window.CARGARAN_SNAPSHOT = {
   "794": {
    "team": {
     "id": "794",
+    "logoId": "2634",
     "name": "Tennessee State Tigers",
     "short": "Tennessee St",
     "abbr": "TNST",
@@ -16122,6 +16705,7 @@ window.CARGARAN_SNAPSHOT = {
   "795": {
    "team": {
     "id": "795",
+    "logoId": "2635",
     "name": "Tennessee Tech Golden Eagles",
     "short": "Tennessee Tech",
     "abbr": "TNTC",
@@ -16156,6 +16740,7 @@ window.CARGARAN_SNAPSHOT = {
   "796": {
    "team": {
     "id": "796",
+    "logoId": "2630",
     "name": "UT Martin Skyhawks",
     "short": "UT Martin",
     "abbr": "UTM",
@@ -16190,6 +16775,7 @@ window.CARGARAN_SNAPSHOT = {
   "797": {
    "team": {
     "id": "797",
+    "logoId": "357",
     "name": "Texas A&M-Corpus Christi Islanders",
     "short": "Texas A&M-CC",
     "abbr": "AMCC",
@@ -16224,6 +16810,7 @@ window.CARGARAN_SNAPSHOT = {
   "799": {
    "team": {
     "id": "799",
+    "logoId": "2649",
     "name": "Toledo Rockets",
     "short": "Toledo",
     "abbr": "TOL",
@@ -16258,6 +16845,7 @@ window.CARGARAN_SNAPSHOT = {
   "800": {
    "team": {
     "id": "800",
+    "logoId": "202",
     "name": "Tulsa Golden Hurricane",
     "short": "Tulsa",
     "abbr": "TLSA",
@@ -16292,6 +16880,7 @@ window.CARGARAN_SNAPSHOT = {
   "801": {
    "team": {
     "id": "801",
+    "logoId": "5",
     "name": "UAB Blazers",
     "short": "UAB",
     "abbr": "UAB",
@@ -16326,6 +16915,7 @@ window.CARGARAN_SNAPSHOT = {
   "802": {
    "team": {
     "id": "802",
+    "logoId": "302",
     "name": "UC Davis Aggies",
     "short": "UC Davis",
     "abbr": "UCD",
@@ -16360,6 +16950,7 @@ window.CARGARAN_SNAPSHOT = {
   "803": {
    "team": {
     "id": "803",
+    "logoId": "2349",
     "name": "UMass Lowell River Hawks",
     "short": "UMass Lowell",
     "abbr": "UML",
@@ -16394,6 +16985,7 @@ window.CARGARAN_SNAPSHOT = {
   "804": {
    "team": {
     "id": "804",
+    "logoId": "2378",
     "name": "UMBC Retrievers",
     "short": "UMBC",
     "abbr": "UMBC",
@@ -16428,6 +17020,7 @@ window.CARGARAN_SNAPSHOT = {
   "805": {
    "team": {
     "id": "805",
+    "logoId": "140",
     "name": "Kansas City Kangaroos",
     "short": "Kansas City",
     "abbr": "KC",
@@ -16462,6 +17055,7 @@ window.CARGARAN_SNAPSHOT = {
   "807": {
    "team": {
     "id": "807",
+    "logoId": "2908",
     "name": "South Carolina Upstate Spartans",
     "short": "SC Upstate",
     "abbr": "SCUP",
@@ -16496,6 +17090,7 @@ window.CARGARAN_SNAPSHOT = {
   "808": {
    "team": {
     "id": "808",
+    "logoId": "328",
     "name": "Utah State Aggies",
     "short": "Utah State",
     "abbr": "USU",
@@ -16530,6 +17125,7 @@ window.CARGARAN_SNAPSHOT = {
   "809": {
    "team": {
     "id": "809",
+    "logoId": "3084",
     "name": "Utah Valley Wolverines",
     "short": "Utah Valley",
     "abbr": "UVU",
@@ -16564,6 +17160,7 @@ window.CARGARAN_SNAPSHOT = {
   "810": {
    "team": {
     "id": "810",
+    "logoId": "2638",
     "name": "UTEP Miners",
     "short": "UTEP",
     "abbr": "UTEP",
@@ -16598,6 +17195,7 @@ window.CARGARAN_SNAPSHOT = {
   "812": {
    "team": {
     "id": "812",
+    "logoId": "222",
     "name": "Villanova Wildcats",
     "short": "Villanova",
     "abbr": "VILL",
@@ -16632,6 +17230,7 @@ window.CARGARAN_SNAPSHOT = {
   "814": {
    "team": {
     "id": "814",
+    "logoId": "2681",
     "name": "Wagner Seahawks",
     "short": "Wagner",
     "abbr": "WAG",
@@ -16666,6 +17265,7 @@ window.CARGARAN_SNAPSHOT = {
   "815": {
    "team": {
     "id": "815",
+    "logoId": "2692",
     "name": "Weber State Wildcats",
     "short": "Weber St",
     "abbr": "WEB",
@@ -16700,6 +17300,7 @@ window.CARGARAN_SNAPSHOT = {
   "816": {
    "team": {
     "id": "816",
+    "logoId": "2710",
     "name": "Western Illinois Leathernecks",
     "short": "W Illinois",
     "abbr": "WIU",
@@ -16734,6 +17335,7 @@ window.CARGARAN_SNAPSHOT = {
   "817": {
    "team": {
     "id": "817",
+    "logoId": "2711",
     "name": "Western Michigan Broncos",
     "short": "W Michigan",
     "abbr": "WMU",
@@ -16768,6 +17370,7 @@ window.CARGARAN_SNAPSHOT = {
   "818": {
    "team": {
     "id": "818",
+    "logoId": "275",
     "name": "Wisconsin Badgers",
     "short": "Wisconsin",
     "abbr": "WIS",
@@ -16802,6 +17405,7 @@ window.CARGARAN_SNAPSHOT = {
   "820": {
    "team": {
     "id": "820",
+    "logoId": "43",
     "name": "Yale Bulldogs",
     "short": "Yale",
     "abbr": "YALE",
@@ -16836,6 +17440,7 @@ window.CARGARAN_SNAPSHOT = {
   "881": {
    "team": {
     "id": "881",
+    "logoId": "3101",
     "name": "Utah Tech Trailblazers",
     "short": "Utah Tech",
     "abbr": "UTU",
@@ -16870,6 +17475,7 @@ window.CARGARAN_SNAPSHOT = {
   "1106": {
    "team": {
     "id": "1106",
+    "logoId": "2453",
     "name": "North Alabama Lions",
     "short": "North Alabama",
     "abbr": "UNA",
@@ -16904,6 +17510,7 @@ window.CARGARAN_SNAPSHOT = {
   "1141": {
    "team": {
     "id": "1141",
+    "logoId": "2771",
     "name": "Merrimack Warriors",
     "short": "Merrimack",
     "abbr": "MRMK",
@@ -16938,6 +17545,7 @@ window.CARGARAN_SNAPSHOT = {
   "1149": {
    "team": {
     "id": "1149",
+    "logoId": "2627",
     "name": "Tarleton State Texans",
     "short": "Tarleton St",
     "abbr": "TAR",
@@ -16972,6 +17580,7 @@ window.CARGARAN_SNAPSHOT = {
   "1150": {
    "team": {
     "id": "1150",
+    "logoId": "91",
     "name": "Bellarmine Knights",
     "short": "Bellarmine",
     "abbr": "BELL",
@@ -17006,6 +17615,7 @@ window.CARGARAN_SNAPSHOT = {
   "1155": {
    "team": {
     "id": "1155",
+    "logoId": "28",
     "name": "UC San Diego Tritons",
     "short": "UC San Diego",
     "abbr": "UCSD",
@@ -17040,6 +17650,7 @@ window.CARGARAN_SNAPSHOT = {
   "1188": {
    "team": {
     "id": "1188",
+    "logoId": "2900",
     "name": "St. Thomas Tommies",
     "short": "St Thomas",
     "abbr": "STMN",
@@ -17074,6 +17685,7 @@ window.CARGARAN_SNAPSHOT = {
   "1237": {
    "team": {
     "id": "1237",
+    "logoId": "2837",
     "name": "East Texas A&M Lions",
     "short": "East Texas A&M",
     "abbr": "TAMC",
@@ -17108,6 +17720,7 @@ window.CARGARAN_SNAPSHOT = {
   "1240": {
    "team": {
     "id": "1240",
+    "logoId": "2815",
     "name": "Lindenwood Lions",
     "short": "Lindenwood",
     "abbr": "LIN",
@@ -17142,6 +17755,7 @@ window.CARGARAN_SNAPSHOT = {
   "1241": {
    "team": {
     "id": "1241",
+    "logoId": "284",
     "name": "Stonehill Skyhawks",
     "short": "Stonehill",
     "abbr": "STO",
@@ -17176,6 +17790,7 @@ window.CARGARAN_SNAPSHOT = {
   "1251": {
    "team": {
     "id": "1251",
+    "logoId": "88",
     "name": "Southern Indiana Screaming Eagles",
     "short": "S Indiana",
     "abbr": "USI",
@@ -17210,6 +17825,7 @@ window.CARGARAN_SNAPSHOT = {
   "1254": {
    "team": {
     "id": "1254",
+    "logoId": "2511",
     "name": "Queens University Royals",
     "short": "Queens",
     "abbr": "QUOC",
@@ -17244,6 +17860,7 @@ window.CARGARAN_SNAPSHOT = {
   "129696": {
    "team": {
     "id": "129696",
+    "logoId": "2698",
     "name": "West Georgia Wolves",
     "short": "West Georgia",
     "abbr": "WES",
@@ -17278,6 +17895,7 @@ window.CARGARAN_SNAPSHOT = {
   "129697": {
    "team": {
     "id": "129697",
+    "logoId": "2385",
     "name": "Mercyhurst Lakers",
     "short": "Mercyhurst",
     "abbr": "MER",
@@ -17312,6 +17930,7 @@ window.CARGARAN_SNAPSHOT = {
   "129708": {
    "team": {
     "id": "129708",
+    "logoId": "2441",
     "name": "New Haven Chargers",
     "short": "New Haven",
     "abbr": "NHVN",
