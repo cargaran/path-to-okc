@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" type="image/png" href="icon-192.png" />
+<link rel="apple-touch-icon" href="icon-192.png" />
+<link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#b3372a" />
+<title>Path to OKC — College Softball</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#f5f1ec; --surface:#fffdfa; --surface2:#efe8df; --text:#1c1917; --dim:#6f6357;
+    --border:#e0d4c6; --accent:#b3372a; --accent-ink:#ffffff;
+    --good:#3f6212; --good-bg:#e6efdb; --warn:#b45309; --warn-bg:#f7e8d3; --bad:#9f2d20; --bad-bg:#f6ddd8;
+    --radius:12px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#17120e; --surface:#231b15; --surface2:#2c231b; --text:#f3ede6; --dim:#ab9c8c;
+      --border:#40342a; --accent:#e0654f; --accent-ink:#1c100c;
+      --good:#a3c96b; --good-bg:#2c3a1c; --warn:#e8a04c; --warn-bg:#423014; --bad:#ef8a76; --bad-bg:#47231c;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  button{font-family:inherit;cursor:pointer;min-height:2rem}
+  a{color:var(--accent)}
+  .wrap{max-width:1024px;margin:0 auto;padding:20px 16px 64px}
+  @media(min-width:640px){.wrap{padding-left:24px;padding-right:24px}}
+  .font-display{font-family:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;letter-spacing:.02em}
+  .pill{display:inline-flex;align-items:center;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;line-height:18px;white-space:nowrap}
+  .pill-good{background:var(--good-bg);color:var(--good)} .pill-warn{background:var(--warn-bg);color:var(--warn)} .pill-bad{background:var(--bad-bg);color:var(--bad)}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:999px;flex:none}
+  .dot-good{background:var(--good)} .dot-warn{background:var(--warn)} .dot-bad{background:var(--bad)}
+  .card{border:1px solid var(--border);background:var(--surface);border-radius:var(--radius);padding:16px}
+  .eyebrow{font-family:"Barlow Condensed",sans-serif;font-size:18px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--accent)}
+  h1.hero{font-family:"Barlow Condensed",sans-serif;font-size:52px;font-weight:700;text-transform:uppercase;line-height:.95;margin:20px 0 0}
+  @media(min-width:640px){h1.hero{font-size:64px}}
+  .muted{color:var(--dim)} .small{font-size:12px} .sm{font-size:14px;line-height:1.55}
+  .ladder{display:grid;gap:8px;margin-top:20px}
+  @media(min-width:640px){.ladder{grid-template-columns:repeat(3,1fr)}}
+  .ladder .step{border:1px solid var(--border);background:var(--surface);border-radius:var(--radius);padding:12px}
+  .ladder .step .k{font-family:"Barlow Condensed",sans-serif;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--accent)}
+  .ladder .step .t{font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:600;text-transform:uppercase;line-height:1;margin-top:4px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .chip{border-radius:999px;background:var(--surface2);padding:4px 10px;font-size:12px;font-weight:500}
+  h2.pick{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700;text-transform:uppercase;margin:32px 0 0}
+  .search{width:100%;border:1px solid var(--border);background:var(--surface);border-radius:var(--radius);padding:8px 12px;font-size:16px;color:var(--text);margin-top:12px;min-height:2rem}
+  .conf-name{font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--dim);margin:0}
+  .team-list{list-style:none;margin:8px 0 0;padding:0;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);overflow:hidden}
+  .team-row{display:flex;align-items:stretch;border-top:1px solid var(--border)}
+  .team-row:first-child{border-top:none}
+  .team-row.selected{background:var(--surface2)}
+  .team-main{flex:1;min-width:0;background:none;border:none;text-align:left;padding:10px 12px;color:var(--text);display:flex;align-items:center;gap:12px}
+  .team-main .nm{display:block;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .team-main .sub{display:block;font-size:12px;color:var(--dim);margin-top:2px}
+  .dots{display:flex;align-items:center;gap:6px;flex:none}
+  .star-btn{background:none;border:none;font-size:20px;line-height:1;padding:0 12px;color:var(--warn);flex:none}
+  .star-btn.off{color:var(--dim)}
+  .seed-chip{display:inline-block;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:0 7px;font-size:11px;font-weight:700}
+  .paths{display:grid;gap:12px;margin-top:16px}
+  @media(min-width:1024px){.paths{grid-template-columns:repeat(3,1fr)}}
+  .path-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .path-head h3{font-family:"Barlow Condensed",sans-serif;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--dim);margin:0}
+  .path-headline{margin:8px 0 0;font-size:18px;font-weight:600;line-height:1.3}
+  details.ref{border:1px solid var(--border);background:var(--surface);border-radius:var(--radius);margin-top:16px}
+  details.ref summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+  details.ref .body{border-top:1px solid var(--border);padding:16px}
+  details.ref ul.disc{list-style:disc;padding-left:20px;margin:0}
+  details.ref ul.disc li{font-size:14px;line-height:1.55;margin-top:8px}
+  details.ref ul.disc li:first-child{margin-top:0}
+  table.seeds{width:100%;min-width:520px;border-collapse:collapse;text-align:left;font-size:14px}
+  table.seeds th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--dim);padding:4px 8px 4px 0;font-weight:600}
+  table.seeds td{padding:6px 8px 6px 0;border-top:1px solid var(--border)}
+  .scrollx{overflow-x:auto}
+  .bubble-grid{display:grid;gap:16px}
+  @media(min-width:640px){.bubble-grid{grid-template-columns:1fr 1fr}}
+  .rank-list{list-style:none;margin:0;padding:0;display:grid;gap:0 24px}
+  @media(min-width:640px){.rank-list{grid-template-columns:1fr 1fr}}
+  .rank-list li{display:flex;align-items:baseline;gap:8px;border-bottom:1px solid var(--border);padding:6px 0;font-size:14px}
+  .rank-list .rk{font-family:"Barlow Condensed",sans-serif;width:28px;font-size:18px;font-weight:600}
+  .aq-list{list-style:none;margin:0;padding:0}
+  .aq-list li{padding:8px 0;border-top:1px solid var(--border);font-size:14px}
+  .aq-list li:first-child{border-top:none}
+  .dates{display:grid;gap:0 24px}
+  @media(min-width:640px){.dates{grid-template-columns:1fr 1fr}}
+  .dates .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-bottom:1px solid var(--border);padding:6px 0;font-size:14px}
+  .foot{margin-top:28px;text-align:center;font-size:12px;color:var(--dim);line-height:1.7}
+  .ad-overlay{position:fixed;inset:0;background:rgba(12,10,8,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:50}
+  .ad-overlay.open{display:flex}
+  .ad-sheet{background:var(--surface);color:var(--text);width:100%;max-width:480px;border-radius:16px;padding:22px 20px}
+  .ad-box{border:1.5px dashed var(--border);border-radius:14px;padding:18px 14px;text-align:center;background:var(--surface2);margin-top:12px}
+  .ad-label{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:700}
+  .btn{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:0 16px;font-weight:600;font-size:14px;min-height:40px}
+  .btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="adSlot"></div>
+
+  <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px">
+    <p class="eyebrow" id="seasonLabel">NCAA Division I Softball</p>
+    <span class="pill pill-warn">Final 2026 edition</span>
+  </div>
+  <p class="small muted" id="metaLine" style="margin-top:4px"></p>
+  <p class="small muted" id="liveNote" role="status" style="margin-top:2px"></p>
+
+  <h1 class="hero">Texas goes back to back in OKC</h1>
+  <p class="sm" id="championNote" style="max-width:640px;margin-top:12px"></p>
+
+  <div class="ladder" aria-label="The road to Oklahoma City">
+    <div class="step"><p class="k">Step 1</p><p class="t">Regionals</p><p class="small muted" style="margin-top:4px">16 campus sites · four teams each · double-elimination</p></div>
+    <div class="step"><p class="k">Step 2</p><p class="t">Super Regionals</p><p class="small muted" style="margin-top:4px">8 campus sites · best-of-three</p></div>
+    <div class="step"><p class="k">Step 3</p><p class="t">Women's College World Series</p><p class="small muted" style="margin-top:4px">Devon Park · Oklahoma City · the last eight</p></div>
+  </div>
+
+  <div id="wcwsWrap"></div>
+
+  <h2 class="pick">Pick your team</h2>
+  <p class="sm muted" id="pickNote" style="margin-top:4px"></p>
+  <label><span class="sr-only">Search teams</span>
+    <input class="search" type="search" id="search" placeholder="Search a school or conference…" />
+  </label>
+
+  <div id="detailWrap"></div>
+  <div id="listWrap"></div>
+  <div id="seedsWrap"></div>
+  <div id="bubbleWrap"></div>
+  <div id="refWrap"></div>
+
+  <p class="foot">
+    <b>Path to OKC</b> by Cargaran · College softball's three roads to the postseason — the conference bid, the at-large bubble, and the road to Devon Park.<br>
+    <span id="footAsOf"></span><br>
+    <a href="https://muse.ai/s/cargaran-privacy-policies-bxn6yr32nxfxd3/Yr1BlH4d2e_Ij47E-6pFnceC9TTk2ppeSZ08MAP-DOQ#path-to-okc" target="_blank" rel="noreferrer">Privacy Policy</a>
+  </p>
+</div>
+
+<!-- AD BREAK OVERLAY (placeholder: opens >= 2, at most once an hour; first open always ad-free) -->
+<div class="ad-overlay" id="adOverlay" role="dialog" aria-modal="true" aria-labelledby="adTitle">
+  <div class="ad-sheet">
+    <h2 class="font-display" id="adTitle" style="margin:0;font-size:26px;text-transform:uppercase">Ad break</h2>
+    <div class="ad-box">
+      <div class="ad-label">Advertisement</div>
+      <p class="sm" style="margin:8px 0 0">In the store app a short ad plays here. This placeholder runs only when the app opens — never on the first open after install, and at most once an hour after that.</p>
+      <p class="small muted" id="adCount" style="margin-top:10px"></p>
+    </div>
+    <div style="display:flex;gap:8px;margin-top:14px">
+      <button class="btn primary" id="adClose" style="flex:1">Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  "use strict";
+  var PREFIX = "cargaran.okc.";
+  var CACHE_KEY = PREFIX + "cache";
+  var FOLLOW_KEY = PREFIX + "follow";
+  var AD_KEY = PREFIX + "adstate";
+  var SNAPSHOT = window.CARGARAN_SNAPSHOT;
+  var ESPN_URLS = [
+    "https://site.api.espn.com/apis/v2/sports/softball/college-softball/standings?season=2026",
+    "https://site.api.espn.com/apis/v2/sports/baseball/college-softball/standings?season=2026"
+  ];
+
+  var CONF_LABEL = { champion: "Conference champion", missed: "Missed the bid" };
+  var ATLARGE_LABEL = { "not-needed": "Automatic bid", "in": "At-large: in", "last-in": "Last four in", "first-out": "First four out", "left-out": "Left out" };
+  var OKC_LABEL = { champion: "National champion", "runner-up": "WCWS runner-up", wcws: "Reached the WCWS", field: "In the field", out: "Out" };
+  function confKind(s){ return s === "champion" ? "good" : "bad"; }
+  function atlargeKind(s){ return (s === "not-needed" || s === "in") ? "good" : (s === "last-in" ? "warn" : "bad"); }
+  function okcKind(s){ return (s === "champion" || s === "runner-up" || s === "wcws") ? "good" : (s === "field" ? "warn" : "bad"); }
+
+  function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function clone(o){ return JSON.parse(JSON.stringify(o)); }
+  function lsGet(k){ try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch(e){ return null; } }
+  function lsSet(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+  function recordOf(t){
+    if (t.wins == null || t.losses == null) return "Record n/a";
+    return t.wins + "-" + t.losses + (t.ties > 0 ? "-" + t.ties : "");
+  }
+  function allTeams(data){
+    var out = [];
+    (data.teams || []).forEach(function(c){ c.teams.forEach(function(t){ out.push(t); }); });
+    return out;
+  }
+
+  // ---------- Initial data: cache first, else the bundled snapshot. Never blank. ----------
+  var data = null;
+  var cached = lsGet(CACHE_KEY);
+  if (cached && Array.isArray(cached.teams) && cached.overview && cached.reference) data = cached;
+  else data = clone(SNAPSHOT);
+
+  var follows = lsGet(FOLLOW_KEY);
+  if (!Array.isArray(follows)) follows = [];
+  var followSet = {};
+  follows.forEach(function(id){ followSet[id] = 1; });
+
+  var selectedId = "538"; // Texas, the champion
+  var search = "";
+
+  // ---------- ESPN live merge ----------
+  // Parser: converts an ESPN standings payload into {season, teams:[{espnId,wins,losses,ties}]}.
+  function parseEspnStandings(payload){
+    if (!payload || typeof payload !== "object") return null;
+    var season = null;
+    if (payload.season && payload.season.year != null) season = Number(payload.season.year);
+    var entries = null;
+    function walk(node){
+      if (!node || typeof node !== "object") return;
+      if (Array.isArray(node)) { node.forEach(walk); return; }
+      if (node.standings && Array.isArray(node.standings.entries)) {
+        if (season == null && node.standings.season != null) season = Number(node.standings.season);
+        if (!entries) entries = node.standings.entries;
+      }
+      if (Array.isArray(node.entries) && node.entries.length && node.entries[0] && node.entries[0].team) {
+        if (!entries) entries = node.entries;
+      }
+      Object.keys(node).forEach(function(k){ walk(node[k]); });
+    }
+    walk(payload);
+    if (!entries) return { season: season, teams: [] };
+    var teams = entries.map(function(e){
+      var stats = {};
+      (e.stats || []).forEach(function(s){ stats[s.name] = s.value; });
+      function num(v){ var n = Number(v); return isFinite(n) ? n : null; }
+      return { espnId: String(e.team && e.team.id), wins: num(stats.wins), losses: num(stats.losses), ties: num(stats.ties) || 0 };
+    }).filter(function(t){ return t.espnId && t.wins != null && t.losses != null; });
+    return { season: season, teams: teams };
+  }
+
+  // Season guard + final-record guard: a live merge applies ONLY when the
+  // payload's season matches the snapshot season AND team ids match. For a
+  // team whose snapshot record is FINAL (finalRecord === 1), a live record
+  // covering fewer games (e.g. a regular-season-only feed read in the
+  // offseason) never overwrites the final picture.
+  function mergeLive(base, parsed){
+    var snapSeason = Number(base.season || (base.overview ? "" : ""));
+    if (!snapSeason && base.asOf) { /* season field is authoritative */ }
+    if (parsed.season == null || Number(parsed.season) !== Number(base.season)) {
+      return { applied: 0, reason: "season-mismatch" };
+    }
+    var byId = {};
+    parsed.teams.forEach(function(t){ byId[t.espnId] = t; });
+    var merged = clone(base);
+    var applied = 0;
+    allTeams(merged).forEach(function(t){
+      var live = byId[String(t.id)];
+      if (!live) return;
+      var liveGames = live.wins + live.losses + (live.ties || 0);
+      var snapGames = (t.wins || 0) + (t.losses || 0) + (t.ties || 0);
+      if (t.finalRecord === 1 && liveGames < snapGames) return; // keep the final record
+      if (t.wins !== live.wins || t.losses !== live.losses || t.ties !== (live.ties || 0)) {
+        t.wins = live.wins; t.losses = live.losses; t.ties = live.ties || 0; applied++;
+      }
+    });
+    // Keep detail copies in sync with the merged records.
+    if (merged.details) {
+      allTeams(merged).forEach(function(t){
+        var d = merged.details[t.id];
+        if (d && d.team) { d.team.wins = t.wins; d.team.losses = t.losses; d.team.ties = t.ties; }
+      });
+    }
+    return { applied: applied, reason: applied > 0 ? "merged" : "no-newer-records" };
+  }
+
+  function todayLabel(){
+    try { return new Date().toLocaleDateString(undefined, { weekday: "long", year: "numeric", month: "long", day: "numeric" }); }
+    catch(e){ return new Date().toDateString(); }
+  }
+
+  function refreshLive(){
+    var note = document.getElementById("liveNote");
+    var i = 0;
+    function attempt(){
+      if (i >= ESPN_URLS.length) { if (note) note.textContent = ""; return; }
+      var url = ESPN_URLS[i++];
+      fetch(url).then(function(res){ if (!res.ok) throw new Error("http " + res.status); return res.json(); })
+        .then(function(payload){
+          var parsed = parseEspnStandings(payload);
+          if (!parsed || parsed.teams.length === 0) { attempt(); return; }
+          if (parsed.season == null || Number(parsed.season) !== Number(data.season)) {
+            if (note) note.textContent = "Live feed is for a different season — showing the final 2026 snapshot as of " + data.asOf + ".";
+            return;
+          }
+          var result = mergeLive(data, parsed);
+          if (result.applied > 0) {
+            data.asOf = todayLabel();
+            lsSet(CACHE_KEY, data);
+            renderAll();
+            if (note) note.textContent = "Records refreshed from ESPN on open.";
+          } else {
+            if (note) note.textContent = "Final 2026 picture confirmed — the snapshot below is complete through the WCWS.";
+          }
+        })
+        .catch(function(){ attempt(); });
+    }
+    attempt();
+  }
+
+  // ---------- Rendering ----------
+  function dotsHtml(t){
+    var dots = [
+      { kind: confKind(t.confStatus), label: "Conference path: " + (CONF_LABEL[t.confStatus] || t.confStatus) },
+      { kind: atlargeKind(t.atlargeStatus), label: "At-large path: " + (ATLARGE_LABEL[t.atlargeStatus] || t.atlargeStatus) },
+      { kind: okcKind(t.okcStatus), label: "Road to OKC: " + (OKC_LABEL[t.okcStatus] || t.okcStatus) }
+    ];
+    return '<span class="dots" aria-hidden="true">' + dots.map(function(d){ return '<span class="dot dot-' + d.kind + '" title="' + esc(d.label) + '"></span>'; }).join("") + "</span>";
+  }
+  function rowHtml(t, followRow){
+    var star = followSet[t.id] ? "★" : "☆";
+    var starCls = followSet[t.id] ? "star-btn" : "star-btn off";
+    var starLabel = followSet[t.id] ? ("Unfollow " + t.name + " for 2027") : ("Follow " + t.name + " for 2027");
+    return '<li class="team-row' + (selectedId === t.id ? " selected" : "") + '"' + (followRow ? ' data-follow-row' : ' data-team-row') + ' data-id="' + esc(t.id) + '">' +
+      '<button type="button" class="team-main" data-team="' + esc(t.id) + '">' +
+        '<span style="min-width:0;flex:1"><span class="nm">' + esc(t.name) + '</span>' +
+        '<span class="sub">' + esc(recordOf(t)) +
+          (t.seed != null ? ' · <span class="seed-chip">No. ' + t.seed + ' seed</span>' : "") +
+          (t.rpiRank != null ? " · RPI " + t.rpiRank : "") +
+          (t.aq === 1 ? " · AQ" : "") +
+          " · " + esc(t.finish) + '</span></span>' + dotsHtml(t) +
+      '</button>' +
+      '<button type="button" class="' + starCls + '" data-star="' + esc(t.id) + '" aria-label="' + esc(starLabel) + '" title="Follow for 2027">' + star + '</button>' +
+    '</li>';
+  }
+  function renderList(){
+    var wrap = document.getElementById("listWrap");
+    var q = search.trim().toLowerCase();
+    var html = "";
+    // Following section (pinned at top)
+    var followed = allTeams(data).filter(function(t){ return followSet[t.id]; });
+    if (followed.length) {
+      html += '<section aria-label="Following" style="margin-top:24px"><h3 class="conf-name">Following — for 2027</h3><ul class="team-list">' +
+        followed.map(function(t){ return rowHtml(t, true); }).join("") + "</ul></section>";
+    }
+    var groups = (data.teams || []).map(function(c){
+      return { conference: c.conference, teams: c.teams.filter(function(t){
+        return !q || t.name.toLowerCase().indexOf(q) >= 0 || t.short.toLowerCase().indexOf(q) >= 0 || t.conference.toLowerCase().indexOf(q) >= 0;
+      })};
+    }).filter(function(c){ return c.teams.length > 0; });
+    if (groups.length === 0) {
+      html += '<p class="sm muted" style="margin-top:16px">No tracked team matches that search. Path to OKC tracks the 2026 postseason picture — every team in the field, the first four out, and Auburn — 69 teams, not all of Division I.</p>';
+    }
+    html += groups.map(function(c){
+      return '<section aria-label="' + esc(c.conference) + ' teams" style="margin-top:20px"><h3 class="conf-name">' + esc(c.conference) + '</h3><ul class="team-list">' +
+        c.teams.map(function(t){ return rowHtml(t, false); }).join("") + "</ul></section>";
+    }).join("");
+    wrap.innerHTML = html;
+  }
+  function pathPanel(label, kind, statusLabel, headline, detail){
+    return '<section class="card"><div class="path-head"><h3>' + esc(label) + '</h3><span class="pill pill-' + kind + '">' + esc(statusLabel) + '</span></div>' +
+      '<p class="path-headline">' + esc(headline) + '</p><p class="sm" style="margin-top:8px">' + esc(detail) + "</p></section>";
+  }
+  function renderDetail(){
+    var wrap = document.getElementById("detailWrap");
+    var d = data.details ? data.details[selectedId] : null;
+    if (!d) { wrap.innerHTML = ""; return; }
+    var team = d.team, path = d.path;
+    var html = '<div style="margin-top:16px"><h2 class="font-display" style="font-size:38px;font-weight:700;text-transform:uppercase;line-height:1;margin:0">' + esc(team.name) + "</h2>" +
+      '<p class="sm muted" style="margin-top:4px">' + esc(team.conference) +
+        (team.conference2027 ? " · moves to the " + esc(team.conference2027) + " in 2027" : "") + " · " + esc(recordOf(team)) +
+        (team.finalRecord === 1 ? " (final)" : " (at selection)") +
+        (team.rpiRank != null ? " · Final RPI No. " + team.rpiRank : "") +
+        (team.seed != null ? " · No. " + team.seed + " national seed" : "") +
+        (team.aq === 1 ? " · Automatic qualifier" : "") + "</p>" +
+      '<p style="margin-top:8px"><span class="pill pill-' + okcKind(path.okcStatus) + '">' + esc(path.finish) + "</span> " +
+        '<button type="button" class="btn" data-star="' + esc(team.id) + '">' + (followSet[team.id] ? "★ Following for 2027" : "☆ Follow for 2027") + "</button></p>";
+    if (d.seedRow) {
+      html += '<p class="sm" style="margin-top:12px">Hosted the ' + esc(d.seedRow.hostCity) + " Regional as the No. " + d.seedRow.seed + " seed — went in at " + esc(d.seedRow.selectionRecord) + ", finished " + esc(d.seedRow.finalRecord) + ".</p>";
+    }
+    html += '<div class="paths">' +
+      pathPanel("Conference path", confKind(path.confStatus), CONF_LABEL[path.confStatus] || path.confStatus, path.confHeadline, path.confDetail) +
+      pathPanel("At-large path", atlargeKind(path.atlargeStatus), ATLARGE_LABEL[path.atlargeStatus] || path.atlargeStatus, path.atlargeHeadline, path.atlargeDetail) +
+      pathPanel("Road to OKC", okcKind(path.okcStatus), OKC_LABEL[path.okcStatus] || path.okcStatus, path.okcHeadline, path.okcDetail) +
+    "</div>";
+    if (d.confChampion && d.confChampion.team !== team.name) {
+      html += '<p class="small muted" style="margin-top:12px">' + esc(team.conference) + " automatic bid: " + esc(d.confChampion.team) + (d.confChampion.note ? " — " + esc(d.confChampion.note) : "") + "</p>";
+    }
+    html += "</div>";
+    wrap.innerHTML = html;
+  }
+  function refSection(title, bodyHtml, open){
+    return '<details class="ref"' + (open ? " open" : "") + "><summary><span>" + esc(title) + '</span><span aria-hidden="true" class="muted">+</span></summary><div class="body">' + bodyHtml + "</div></details>";
+  }
+  function renderStatic(){
+    var ov = data.overview, ref = data.reference;
+    document.getElementById("seasonLabel").textContent = ov.seasonLabel || "NCAA Division I Softball";
+    document.getElementById("metaLine").textContent = "Snapshot as of " + data.asOf + " · " + (ov.rankingsLabel || "");
+    document.getElementById("footAsOf").textContent = "Data as of " + data.asOf;
+    document.getElementById("championNote").textContent = ov.wcws.championNote || "";
+    document.getElementById("pickNote").textContent = "Every team in the 2026 field, plus the first four out and the highest-RPI team left home — " + ov.teamCount + " teams tracked (the postseason-relevant field, not all of Division I). The three dots are its conference, at-large, and Road to OKC paths. Star a team to follow it for 2027.";
+    // WCWS recap
+    document.getElementById("wcwsWrap").innerHTML =
+      '<section aria-label="2026 Women\'s College World Series recap" class="card" style="margin-top:20px">' +
+      '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px"><h2 class="font-display" style="font-size:24px;font-weight:600;text-transform:uppercase;margin:0">The 2026 WCWS</h2>' +
+      '<span class="small muted">' + esc(ov.wcws.dates) + " · " + esc(ov.wcws.venue) + "</span></div>" +
+      '<p class="sm" style="margin-top:8px"><strong>Champion:</strong> ' + esc(ov.wcws.champion) + " · <strong>Runner-up:</strong> " + esc(ov.wcws.runnerUp) + "</p>" +
+      '<p class="sm" style="margin-top:4px">' + esc(ov.wcws.mop) + "</p>" +
+      '<div class="chips">' + ov.wcws.teams.map(function(n){ return '<span class="chip">' + esc(n) + "</span>"; }).join("") + "</div>" +
+      '<p class="small muted" style="margin-top:12px">' + esc(ov.wcws.teamsNote) + "</p></section>";
+    // Seeds
+    document.getElementById("seedsWrap").innerHTML = refSection("Top 16 seeds — the regional hosts",
+      '<div class="scrollx"><table class="seeds"><thead><tr><th>Seed</th><th>Team</th><th>Host site</th><th>At selection</th><th>Final</th><th>Finish</th></tr></thead><tbody>' +
+      ov.seeds.map(function(s){ return "<tr><td class='font-display' style='font-size:18px;font-weight:600'>" + s.seed + "</td><td style='font-weight:500'>" + esc(s.team) + "</td><td>" + esc(s.hostCity) + "</td><td>" + esc(s.selectionRecord) + "</td><td>" + esc(s.finalRecord) + "</td><td>" + esc(s.finish) + "</td></tr>"; }).join("") +
+      '</tbody></table></div><p class="small muted" style="margin-top:12px">New in 2026: the top 32 teams were seeded nationally in pods of four, and the top 16 hosted regionals. Nine of the 16 hosts were SEC teams.</p>', true);
+    // Bubble
+    function bubbleList(items){
+      return items.map(function(b){ return '<li style="list-style:none;margin-top:12px"><p class="sm" style="font-weight:600;margin:0">' + esc(b.team) + '</p><p class="sm muted" style="margin:2px 0 0">' + esc(b.note) + "</p></li>"; }).join("");
+    }
+    document.getElementById("bubbleWrap").innerHTML = refSection("The bubble — last four in, first four out",
+      '<div class="bubble-grid"><div><h3 class="font-display" style="font-size:18px;font-weight:600;text-transform:uppercase;color:var(--good);margin:0">Last four in</h3><ul style="margin:0;padding:0">' + bubbleList(ov.lastIn) + '</ul></div>' +
+      '<div><h3 class="font-display" style="font-size:18px;font-weight:600;text-transform:uppercase;color:var(--bad);margin:0">First four out</h3><ul style="margin:0;padding:0">' + bubbleList(ov.firstOut) + "</ul></div></div>" +
+      '<p class="sm" style="margin-top:16px">And the strangest miss of all: Auburn finished No. 32 in the final RPI — and stayed home at 27-28, the highest-RPI team left out of the field. Open Auburn in the picker for the full story.</p>', true);
+    // Reference
+    var refHtml = "";
+    refHtml += refSection("How the tournament works", '<ul class="disc">' + ref.formatPoints.map(function(p){ return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>");
+    refHtml += refSection("Selection & the RPI bubble", '<ul class="disc">' + ref.selectionPoints.map(function(p){ return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>");
+    refHtml += refSection("Final RPI — top 40", '<ol class="rank-list">' + ref.rpi.map(function(r){ return '<li><span class="rk">' + r.rank + '</span><span style="flex:1;font-weight:500">' + esc(r.team) + '</span><span class="muted">' + esc(r.record) + "</span></li>"; }).join("") + '</ol><p class="small muted" style="margin-top:12px">' + esc(data.recordsNote || ov.recordsNote || "") + "</p>");
+    refHtml += refSection("Final coaches poll — top 25", '<ol class="rank-list">' + ref.poll.map(function(r){ return '<li><span class="rk">' + r.rank + '</span><span style="flex:1;font-weight:500">' + esc(r.team) + '</span><span class="muted">' + esc(r.record) + " · " + r.points + " pts</span></li>"; }).join("") + '</ol><p class="small muted" style="margin-top:12px">NFCA/GoRout coaches poll, June 9, 2026. Texas took 31 first-place votes. Also receiving votes: Belmont, Ole Miss, South Florida, Clemson, South Carolina, and Southeastern Louisiana.</p>');
+    refHtml += refSection("The 31 automatic qualifiers", '<ul class="aq-list">' + ref.aq.map(function(a){ return "<li><span style='font-weight:600'>" + esc(a.team) + '</span> <span class="muted">· ' + esc(a.conference) + "</span>" + (a.note ? '<span class="small muted" style="display:block">' + esc(a.note) + "</span>" : "") + "</li>"; }).join("") + "</ul>");
+    refHtml += refSection("The other tournament — the NISC", '<p class="font-display" style="font-size:24px;font-weight:600;text-transform:uppercase;margin:0">' + esc(ref.nisc.headline) + '</p><ul class="disc" style="margin-top:12px">' + ref.nisc.points.map(function(p){ return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>");
+    refHtml += refSection(ref.outlook2027.headline, '<div class="dates">' + ref.outlook2027.dates.map(function(d){ return '<div class="row"><dt style="font-weight:600">' + esc(d.label) + '</dt><dd class="muted" style="margin:0">' + esc(d.value) + "</dd></div>"; }).join("") + '</div><ul class="disc" style="margin-top:16px">' + ref.outlook2027.points.map(function(p){ return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>");
+    refHtml += refSection("Sources", '<ul style="list-style:none;margin:0;padding:0">' + ref.sources.map(function(s){ return '<li style="margin-top:8px"><a href="' + esc(s.url) + '" target="_blank" rel="noreferrer" style="font-weight:500">' + esc(s.label) + "</a></li>"; }).join("") + "</ul>");
+    document.getElementById("refWrap").innerHTML = refHtml;
+  }
+  function renderAll(){ renderStatic(); renderDetail(); renderList(); }
+
+  // ---------- Follow (star) ----------
+  function toggleFollow(id){
+    if (followSet[id]) { delete followSet[id]; } else { followSet[id] = 1; }
+    follows = Object.keys(followSet);
+    lsSet(FOLLOW_KEY, follows);
+    renderDetail(); renderList();
+  }
+  function selectTeam(id){ selectedId = id; renderDetail(); renderList(); }
+
+  document.addEventListener("click", function(e){
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var star = t.closest("[data-star]");
+    if (star) { toggleFollow(star.getAttribute("data-star")); return; }
+    var main = t.closest("[data-team]");
+    if (main) { selectTeam(main.getAttribute("data-team")); }
+  });
+  var searchEl = document.getElementById("search");
+  if (searchEl && searchEl.addEventListener) searchEl.addEventListener("input", function(){ search = searchEl.value || ""; renderList(); });
+
+  // ---------- Ad gate ----------
+  // Opens counted in cargaran.okc.adstate. First open: ALWAYS ad-free.
+  // Later opens: show only when >= 1 hour since the last ad. Same check
+  // runs again on a 1-hour in-session timer.
+  var adTimer = null;
+  function maybeShowAd(){
+    var st = lsGet(AD_KEY) || { opens: 0, lastAd: 0 };
+    var now = Date.now();
+    if ((st.opens || 0) >= 2 && now - (st.lastAd || 0) >= 3600000) {
+      st.lastAd = now; lsSet(AD_KEY, st);
+      var overlay = document.getElementById("adOverlay");
+      if (overlay) overlay.classList.add("open");
+      var count = document.getElementById("adCount");
+      var secs = 5;
+      if (count) count.textContent = "You can close this in " + secs + "s";
+      clearInterval(adTimer);
+      adTimer = setInterval(function(){
+        secs--;
+        if (count) count.textContent = secs > 0 ? ("You can close this in " + secs + "s") : "Thanks for watching";
+        if (secs <= 0) clearInterval(adTimer);
+      }, 1000);
+      return true;
+    }
+    return false;
+  }
+  (function initAdState(){
+    var st = lsGet(AD_KEY) || { opens: 0, lastAd: 0 };
+    st.opens = (st.opens || 0) + 1;
+    lsSet(AD_KEY, st);
+  })();
+  var adClose = document.getElementById("adClose");
+  if (adClose && adClose.addEventListener) adClose.addEventListener("click", function(){
+    var overlay = document.getElementById("adOverlay");
+    if (overlay) overlay.classList.remove("open");
+    clearInterval(adTimer);
+  });
+  maybeShowAd();
+  setInterval(maybeShowAd, 3600000);
+
+  // ---------- Init ----------
+  renderAll();
+  refreshLive();
+
+  // Test hooks (used by the offline Node harness).
+  window.__OKC = {
+    parseEspnStandings: parseEspnStandings,
+    mergeLive: mergeLive,
+    toggleFollow: toggleFollow,
+    selectTeam: selectTeam,
+    getData: function(){ return data; },
+    getFollows: function(){ return Object.keys(followSet); }
+  };
+})();
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function(){ navigator.serviceWorker.register("./sw.js").catch(function(){}); });
+}
+</script>
+</body>
+</html>
