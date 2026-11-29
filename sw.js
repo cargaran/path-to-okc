@@ -1,7 +1,8 @@
-// cargaran-okc-v1 — app-shell service worker.
+// cargaran-okc-v2 — app-shell service worker.
 // Cache-first for the shell; network-first (cache fallback) for ESPN
 // standings GETs so a repeat open offline still shows last live data.
-const CACHE = 'cargaran-okc-v1';
+// sports-search-fix-v1
+const CACHE = 'cargaran-okc-v2';
 const SHELL = ['./', './index.html', './data.js', './manifest.json', './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
 
 self.addEventListener('install', (event) => {

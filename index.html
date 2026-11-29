@@ -57,6 +57,7 @@
   .team-list{list-style:none;margin:8px 0 0;padding:0;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);overflow:hidden}
   .team-row{display:flex;align-items:stretch;border-top:1px solid var(--border)}
   .team-row:first-child{border-top:none}
+  .team-row.flash{outline:3px solid var(--accent);outline-offset:-2px}
   .team-row.selected{background:var(--surface2)}
   .team-main{flex:1;min-width:0;background:none;border:none;text-align:left;padding:10px 12px;color:var(--text);display:flex;align-items:center;gap:12px}
   .team-main .nm{display:block;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -130,6 +131,10 @@
   <label><span class="sr-only">Search teams</span>
     <input class="search" type="search" id="search" placeholder="Search a school or conference…" />
   </label>
+  <div style="display:flex;gap:8px;margin-top:8px">
+    <button type="button" class="btn primary" id="searchBtn">Search</button>
+    <button type="button" class="btn" id="clearBtn" style="display:none">Clear</button>
+  </div>
 
   <div id="detailWrap"></div>
   <div id="listWrap"></div>
@@ -451,8 +456,39 @@
     var main = t.closest("[data-team]");
     if (main) { selectTeam(main.getAttribute("data-team")); }
   });
+  /* sports-search-fix-v1: one match routine shared by typing, Search button, and Enter. */
+  function currentMatches(){
+    var q = search.trim().toLowerCase();
+    return allTeams(data).filter(function(t){
+      return !q || t.name.toLowerCase().indexOf(q) >= 0 || t.short.toLowerCase().indexOf(q) >= 0 || t.conference.toLowerCase().indexOf(q) >= 0;
+    });
+  }
+  function applySearch(jump){
+    renderList();
+    var cb = document.getElementById("clearBtn");
+    if (cb) cb.style.display = search ? "" : "none";
+    if (!jump) return;
+    var q = search.trim().toLowerCase();
+    var matches = currentMatches();
+    var pick = null;
+    if (q) { for (var i = 0; i < matches.length; i++) { if (matches[i].name.toLowerCase() === q || matches[i].short.toLowerCase() === q) { pick = matches[i]; break; } } }
+    if (!pick && matches.length === 1) pick = matches[0];
+    if (!pick) return;
+    var rows = document.querySelectorAll('[data-id="' + pick.id + '"]');
+    var row = rows && rows.length ? rows[0] : null;
+    if (row) {
+      if (row.scrollIntoView) row.scrollIntoView({ behavior:"smooth", block:"center" });
+      if (row.classList) row.classList.add("flash");
+      setTimeout(function(){ if (row.classList) row.classList.remove("flash"); }, 2000);
+    }
+  }
   var searchEl = document.getElementById("search");
-  if (searchEl && searchEl.addEventListener) searchEl.addEventListener("input", function(){ search = searchEl.value || ""; renderList(); });
+  if (searchEl && searchEl.addEventListener) searchEl.addEventListener("input", function(){ search = searchEl.value || ""; applySearch(false); });
+  if (searchEl && searchEl.addEventListener) searchEl.addEventListener("keydown", function(e){ if (e.key === "Enter") { e.preventDefault(); applySearch(true); } });
+  var searchBtnEl = document.getElementById("searchBtn");
+  if (searchBtnEl) searchBtnEl.addEventListener("click", function(){ applySearch(true); });
+  var clearBtnEl = document.getElementById("clearBtn");
+  if (clearBtnEl) clearBtnEl.addEventListener("click", function(){ search = ""; if (searchEl) searchEl.value = ""; applySearch(false); });
 
   // ---------- Ad gate ----------
   // Opens counted in cargaran.okc.adstate. First open: ALWAYS ad-free.
